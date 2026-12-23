@@ -1,0 +1,714 @@
+[
+ {
+  "id": "c01",
+  "report": "COMPLETE BLOOD COUNT        Female, 34 y\nTest            Result   Flag   Units      Reference\nHemoglobin      9.8      L      g/dL       12.0-15.5\nHematocrit      31.1     L      %          36.0-46.0\nRBC             4.25            10^6/uL    3.90-5.20\nMCV             73.2     L      fL         80.0-100.0\nMCH             23.1     L      pg         27.0-33.0\nMCHC            31.5     L      g/dL       32.0-36.0\nRDW             17.4     H      %          11.5-14.5\nWBC             6.3             10^3/uL    4.0-11.0\nPlatelets       412      H      10^3/uL    150-400\nFerritin        6        L      ng/mL      13-150",
+  "explanation": "Hi! Let's walk through this together.\n\n**The main story: low hemoglobin and small red cells**\nYour hemoglobin is 9.8 g/dL, and your lab likes to see at least 12.0. Hematocrit tells the same story at 31.1%. The red cells you do have are smaller than usual (MCV 73.2 fL) and carry less pigment than usual, which is why both MCH and MCHC are flagged low. RDW, a measure of how much the cells differ in size, is up at 17.4%.\n\n**Iron stores**\nFerritin is 6 ng/mL, less than half of the lower limit of 13. When ferritin is this low together with small, pale red cells, the most common explanation is a shortage of iron, often from heavy periods, pregnancy, diet or slow bleeding somewhere. Your doctor will want to work out which.\n\n**Platelets**\n412 is a hair over the 400 cutoff. Platelets often drift up a little when iron is short.\n\nYour white cell count (6.3) and the number of red cells (4.25) are both fine.\n\nPlease book a visit rather than just buying iron tablets, since the reason matters as much as the number. Go sooner if you are breathless, dizzy or have chest pain.",
+  "errors": []
+ },
+ {
+  "id": "c02",
+  "report": "Male 58 yrs - fasting\n\nTotal cholesterol  232 mg/dL (<200) H\nTriglycerides  185 mg/dL (<150) H\nHDL cholesterol  38 mg/dL (>40) L\nLDL cholesterol, calc  157 mg/dL (<130) H\nGlucose  108 mg/dL (70-99) H\nHbA1c  5.9 % (4.0-5.6) H\nCreatinine  1.02 mg/dL (0.70-1.30)\neGFR  85 mL/min/1.73m2 (>60)",
+  "explanation": "Your kidneys look good: creatinine is 1.02 mg/dL and the eGFR of 85 is comfortably above 60.\n\nThe results that deserve attention are the fats and sugar in your blood. Total cholesterol came back at 232 mg/dL, over the 200 limit, and most of that comes from LDL, the \"bad\" type, which is 175 mg/dL against a target of under 130. Triglycerides are also up at 185. Meanwhile HDL, the protective kind, is slightly short of the mark at 38, when the lab wants more than 40.\n\nOn the sugar side, fasting glucose of 108 and an HbA1c of 5.9% are both a little above range. That is a zone where doctors usually start talking about prevention: more movement, fewer sugary drinks, some weight loss if that applies to you.\n\nNone of this is an emergency. But several mild changes together add up when it comes to heart health, so it makes sense to go over your overall risk (blood pressure, smoking, family history) with your doctor and ask whether medication is worth considering.",
+  "errors": [
+   {
+    "type": "wrong_value",
+    "test": "LDL"
+   }
+  ]
+ },
+ {
+  "id": "c03",
+  "report": "Patient: F, 71\nHaematology / chemistry\n\nWBC | 4.6 | 4.0-10.0 x10^9/L\nRBC | 3.12 L | 3.80-5.10 x10^12/L\nHb | 11.2 L | 11.7-15.5 g/dL\nHct | 33.8 L | 35.0-46.0 %\nMCV | 108.3 H | 80.0-99.0 fL\nMCH | 35.9 H | 27.0-34.0 pg\nMCHC | 33.1 | 31.5-36.0 g/dL\nPlatelets | 168 | 150-400 x10^9/L\nVitamin B12 | 142 L | 200-900 pg/mL\nTSH | 2.1 | 0.4-4.5 mIU/L\nSodium | 131 L | 136-145 mmol/L\nPotassium | 4.3 | 3.5-5.1 mmol/L",
+  "explanation": "The pattern in your blood count is fairly recognizable. You have fewer red cells than expected (3.12, with a lower limit of 3.80), and the ones you have are larger than usual, with an MCV of 108.3 fL. Because each cell is bigger it also carries more hemoglobin, so MCH is raised at 35.9 pg. Overall, though, hemoglobin is slightly low at 11.2 g/dL and hematocrit is 33.8%, also a bit under range.\n\nA likely contributor is right there in the report: vitamin B12 is 142 pg/mL, when at least 200 is expected. B12 is needed to build red cells and to keep nerves healthy. Low levels can come from diet, from stomach problems that block absorption, or from medicines such as metformin and acid reducers.\n\nYour white cells, platelets, thyroid test (TSH 2.1) and potassium are all in range.\n\nThings to raise with your doctor:\n- whether you need B12 by injection or by tablet\n- any numbness, tingling, balance or memory trouble\n- whether folate should be checked too\n\nB12 problems generally respond well to treatment, so don't put off the appointment.",
+  "errors": [
+   {
+    "type": "left_out",
+    "test": "sodium"
+   }
+  ]
+ },
+ {
+  "id": "c04",
+  "report": "67M routine labs: Na 138, K 5.4, Cl 104, CO2 23, BUN 34, Cr 1.62, eGFR 46, Glu 96, Ca 9.3, Hb 12.6",
+  "explanation": "These are mostly kidney and salt-balance tests. Here's what stands out:\n\n1. **Creatinine 1.62 and eGFR 46.** Creatinine is a waste product the kidneys clear. Yours is higher than typical for a man (usually up to about 1.3 mg/dL), and the estimated filtration rate of 46 is below 60. It suggests the kidneys are filtering less than they should.\n2. **BUN 34.** Another waste product, also high. Dehydration can push it up, as can reduced kidney function.\n3. **Potassium 5.4.** Slightly high; most labs stop at around 5.0 or 5.1. Potassium matters because large rises can affect heart rhythm. Yours isn't in the dangerous zone, but it should be rechecked.\n4. **Hemoglobin 12.6.** A little low for a man. This can go along with kidney trouble, but there are many other reasons.\n\nSodium, chloride, bicarbonate, glucose and calcium are all unremarkable.\n\nOne set of labs can't tell whether this is new or long-standing. If you have older results, compare them. And before your appointment make a list of everything you take, especially ibuprofen-type painkillers, blood pressure tablets and potassium supplements or salt substitutes.",
+  "errors": []
+ },
+ {
+  "id": "c05",
+  "report": "Sex: F   Age: 52\n\nTSH\t\t\t6.8\tH\tmIU/L\t0.40 - 4.50\nFree T4\t\t\t0.9\t\tng/dL\t0.8 - 1.8\nVitamin D, 25-OH\t17\tL\tng/mL\t30 - 100\nVitamin B12\t\t512\t\tpg/mL\t200 - 900\nFerritin\t\t88\t\tng/mL\t15 - 150",
+  "explanation": "Quick summary: two things are off, three are fine.\n\n**TSH is raised (6.8 mIU/L, upper limit 4.50).** TSH is the signal your brain sends to tell the thyroid to work harder. The thyroid hormone itself, free T4, is still inside the normal range at 0.9 ng/dL, though toward the bottom of it. So the thyroid seems to be keeping up, but it is being pushed. Doctors often repeat this test in a couple of months and may check for thyroid antibodies before deciding on treatment.\n\n**Vitamin D is low (17 ng/mL).** The lab's reference range is 20 to 100. This is really common, particularly in winter or if you spend most of the day indoors. A supplement usually fixes it; ask your doctor what dose suits you.\n\nVitamin B12 (512) and ferritin (88) are both good, so there's no hint of a B12 or iron shortage here.\n\nIf you've been tired, cold, constipated or gaining weight without a clear reason, mention that, because symptoms help decide what to do about the TSH.",
+  "errors": [
+   {
+    "type": "wrong_range",
+    "test": "vitamin D"
+   }
+  ]
+ },
+ {
+  "id": "c06",
+  "report": "Male, 66 years\nSodium 140 mmol/L (135-145)\nPotassium 4.9 mmol/L (3.5-5.1)\nUrea 11.8 mmol/L (2.8-8.0) H\nCreatinine 142 umol/L (62-106) H\neGFR 47 mL/min/1.73m2 (>60) L\nPhosphate 1.1 mmol/L (0.8-1.5)\nHaemoglobin 128 g/L (130-170) L\nHbA1c 52 mmol/mol (20-42) H\nCRP 2 mg/L (<5)",
+  "explanation": "Your results point to two areas worth discussing: how well your kidneys are filtering, and your blood sugar.\n\nCreatinine is 142 µmol/L (roughly 1.6 mg/dL in American units), above the 106 that this lab uses as its upper limit. Urea, another waste product, is up too at 11.8 mmol/L. The eGFR puts those together into an estimate of kidney filtration, and at 47 it is lower than the expected 60 or more. On the reassuring side, potassium, sodium and phosphate are all being kept in balance.\n\nHbA1c, which reflects average blood sugar over about three months, is 52 mmol/mol, or about 6.9%. That is above the 42 limit. If you already know you have diabetes, this may be close to your target; if you don't, it needs a repeat test to confirm.\n\nHaemoglobin is only just short of range: 128 g/L where 130 is the minimum. CRP is not raised, so nothing here suggests active inflammation.\n\nI'd see your GP in the next couple of weeks. A urine test for protein is a common next step, along with a blood pressure check.",
+  "errors": []
+ },
+ {
+  "id": "c07",
+  "report": "LABORATORIO ANALISI\nSesso: M  Età: 45\n\nEsame                   Risultato    U.M.       Valori di riferimento\nEmoglobina              15,3         g/dL       13,5 - 17,5\nEmatocrito              44,8         %          40,0 - 52,0\nEritrociti              5,21         10^6/uL    4,50 - 5,90\nMCV                     86,0         fL         80,0 - 98,0\nMCH                     29,4         pg         27,0 - 33,0\nMCHC                    34,1         g/dL       32,0 - 36,0\nLeucociti               7,10         10^3/uL    4,00 - 10,00\nPiastrine               238          10^3/uL    150 - 400\nGlicemia                91           mg/dL      70 - 99\nColesterolo totale      214 *        mg/dL      < 200\nColesterolo HDL         52           mg/dL      > 40\nTrigliceridi            110          mg/dL      < 150\nColesterolo LDL         140 *        mg/dL      < 115\nAcido urico             7,8 *        mg/dL      3,4 - 7,0\nALT (GPT)               31           U/L        < 41",
+  "explanation": "Sure, here is your Italian report in plain English.\n\nThe blood count (*emocromo*) is completely normal: hemoglobin 15.3 g/dL, white cells 7.10, platelets 238. No sign of anemia. Your fasting sugar (*glicemia*) of 91 mg/dL is normal as well, and so is the liver enzyme ALT.\n\nThree results carry an asterisk, meaning outside the lab's limits:\n\n• **Total cholesterol: 214 mg/dL.** The lab prefers less than 200, so this is a mild excess.\n• **LDL cholesterol: 140 mg/dL.** This is the kind that builds up in arteries. The limit printed here is 115.\n• **Uric acid (*acido urico*): 7.8 mg/dL.** The upper limit is 7.0. Uric acid comes from breaking down purines, found in red meat, some seafood and beer. High levels don't always cause trouble, but in some people they lead to gout attacks or kidney stones.\n\nYour HDL (52) and triglycerides (110) are where they should be, which helps balance the picture.\n\nAt 45, it's a good time to ask your doctor to estimate your overall cardiovascular risk. That estimate, more than any single number, decides whether diet alone is enough.",
+  "errors": []
+ },
+ {
+  "id": "c08",
+  "report": "Female, age 63\n\nALT (SGPT)            78 U/L       H   [7-35]\nAST (SGOT)            52 U/L       H   [10-35]\nGGT                   61 U/L       H   [5-40]\nAlkaline phosphatase  88 U/L           [35-105]\nTotal bilirubin       0.6 mg/dL        [0.2-1.2]\nAlbumin               4.3 g/dL         [3.5-5.0]\nGlucose, fasting      131 mg/dL    H   [70-99]\nHbA1c                 7.1 %        H   [4.0-5.6]\nTriglycerides         242 mg/dL    H   [<150]",
+  "explanation": "Your liver panel shows some irritation. ALT is 78 U/L, about twice the upper limit of 35, AST is 52, and both GGT (61) and alkaline phosphatase (88) are elevated too. These enzymes leak into the blood when liver cells are stressed. The good news is that the liver is still doing its job: bilirubin is 0.6 and albumin is 4.3, both normal.\n\nBlood sugar is the other issue. Fasting glucose of 131 mg/dL and HbA1c of 7.1% are both above range, and at these levels your doctor will probably want a confirmatory test for diabetes. Triglycerides, a type of blood fat, are 242 when under 150 is desirable.\n\nPut together, these results mean you have fatty liver disease. The encouraging part is that the liver can recover well: losing 7 to 10 percent of body weight, cutting back on sugary drinks and alcohol, and regular exercise can bring the enzymes down.\n\nNext steps: see your doctor soon, bring a list of your medicines and supplements, and ask whether an ultrasound of the liver and tests for viral hepatitis would be useful.",
+  "errors": [
+   {
+    "type": "wrong_status",
+    "test": "ALP"
+   },
+   {
+    "type": "diagnosis",
+    "test": "fatty liver disease"
+   }
+  ]
+ },
+ {
+  "id": "c09",
+  "report": "M / 39 y\nCK .......... 1240 U/L   (39-308)   HIGH\nAST ......... 68 U/L     (10-40)    HIGH\nALT ......... 44 U/L     (7-55)\nLDH ......... 290 U/L    (125-220)  HIGH\nCreatinine .. 1.10 mg/dL (0.70-1.30)\neGFR ........ 88         (>60)\nPotassium ... 4.4 mmol/L (3.5-5.1)\nTSH ......... 2.0 mIU/L  (0.4-4.5)",
+  "explanation": "The number that jumps out is **CK at 1240 U/L**. CK is an enzyme that lives inside muscle, and it spills into the bloodstream when muscle fibers are damaged. The upper limit here is 308, so yours is about four times that.\n\nAST (68) and LDH (290) are high as well. People often assume AST means liver, but muscle contains plenty of it, and since your ALT is normal at 44 the muscle explanation fits better.\n\nThese results show that you have rhabdomyolysis, a breakdown of muscle tissue. Fortunately it hasn't affected your kidneys: creatinine is 1.10 mg/dL, eGFR is 88, and potassium is a normal 4.4. The thyroid test is also normal, which matters because thyroid trouble can sometimes raise CK.\n\nWhat to do now:\n- Drink plenty of fluids.\n- Hold off on hard workouts until your doctor clears you.\n- Tell your doctor about any statin or supplement use.\n- Go to urgent care if your urine turns dark brown or you feel very weak.\n\nA repeat CK within a few days is usually advised to be sure it is falling.",
+  "errors": [
+   {
+    "type": "diagnosis",
+    "test": "rhabdomyolysis"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "report": "Female, 29 y\nWBC 13.8 x10^3/uL\nNeutrophils 79 %\nLymphocytes 14 %\nMonocytes 6 %\nEosinophils 1 %\nBasophils 0 %\nRBC 4.38 x10^6/uL\nHemoglobin 13.4 g/dL\nHematocrit 39.9 %\nMCV 91.2 fL\nPlatelets 287 x10^3/uL\nCRP 46 mg/L",
+  "explanation": "So your report doesn't print any normal ranges, which makes it harder to read. I'll use typical adult values instead.\n\nWhite blood cells: 13.8. Most labs consider 4 to 11 normal, so this is raised. If we look at the breakdown, neutrophils make up 79% of the total, a bit more than the usual 40 to 75% or so. Neutrophils are the first responders to bacterial infections. The share of lymphocytes, 14%, looks low, but that's mostly because neutrophils are taking up more of the pie.\n\nCRP: 46 mg/L. This is a general inflammation marker, and healthy people are usually under 5 or 10. So yes, it's clearly up.\n\nTogether these two suggest that your body is reacting to something, quite possibly an infection, although inflammation from other causes can look identical on paper. The blood test can't say where the problem is.\n\nYour hemoglobin (13.4 g/dL), red cells and platelets (287) are normal, so no anemia and no clotting-cell problem.\n\nIf you have a fever over 38.5 °C, bad abdominal pain, trouble breathing, or feel you're getting worse, get seen today. Otherwise call your doctor, tell them your symptoms, and ask about repeating the count once you're better.",
+  "errors": []
+ },
+ {
+  "id": "c11",
+  "report": "COMPREHENSIVE METABOLIC PANEL   Sex M  Age 49\nComponent\tValue\tRange\tUnit\nSodium\t141\t136-145\tmmol/L\nPotassium\t4.3\t3.5-5.1\tmmol/L\nChloride\t103\t98-107\tmmol/L\nCO2\t26\t22-29\tmmol/L\nBUN\t15\t6-20\tmg/dL\nCreatinine\t0.88\t0.70-1.20\tmg/dL\neGFR\t105\t>60\tmL/min/1.73m2\nGlucose\t88\t70-99\tmg/dL\nCalcium\t9.5\t8.6-10.2\tmg/dL\nTotal protein\t7.2\t6.4-8.3\tg/dL\nAlbumin\t4.5\t3.5-5.2\tg/dL\nTotal bilirubin\t0.7\t0.0-1.2\tmg/dL\nALP\t64\t40-129\tU/L\nALT\t24\t0-41\tU/L\nAST\t21\t0-40\tU/L",
+  "explanation": "Good news: nothing on this panel is out of range. All 15 results fall where your lab expects them to be.\n\nIn case you're curious what each group means:\n\n| Group | Your results | What it tells you |\n|---|---|---|\n| Salts | Sodium 141, potassium 4.3, chloride 103, CO2 26 | Fluid and acid balance looks steady |\n| Kidneys | BUN 15, creatinine 0.88, eGFR 105 | Filtering well |\n| Sugar | Glucose 88 mg/dL | Not elevated; the fasting cutoff is 99 |\n| Liver | ALT 24, AST 21, ALP 64, bilirubin 0.7 | No sign of irritation or blocked bile flow |\n| Proteins and minerals | Total protein 7.2, albumin 4.5, calcium 9.5 | Normal |\n\nA normal metabolic panel is reassuring, but it doesn't look at everything. Cholesterol, thyroid function and blood counts, for example, are separate tests. If you had this done because of a symptom that hasn't gone away, tell your doctor, since normal labs don't rule out every cause. Otherwise, keep doing what you're doing and repeat it at your next regular checkup.",
+  "errors": []
+ },
+ {
+  "id": "c12",
+  "report": "Woman, 73 yr. Renal profile\nCreatinine          118 µmol/L     45-84       H\neGFR                42 mL/min/1.73m²  >60      L\nUrea                9.6 mmol/L     2.5-7.8     H\nPotassium           4.7 mmol/L     3.5-5.3\nCalcium             2.38 mmol/L    2.20-2.60\nHaemoglobin         117 g/L        120-160     L\nFerritin            64 µg/L        15-300",
+  "explanation": "This profile is mostly about your kidneys, and it shows they are working below the expected level.\n\n- **Creatinine** is 118 mg/dL; the top of the range for women at this lab is 84. The higher it is, the less waste is being cleared.\n- **eGFR** is 42. Anything over 60 is what the lab wants to see. Some decline with age is common, but 42 is still worth following up.\n- **Urea** is mildly raised at 9.6 mmol/L. It goes up with reduced kidney function, but also if you haven't had enough to drink.\n\nPotassium (4.7 mmol/L) and calcium (2.38 mmol/L) are normal, so the kidneys are still keeping important minerals in check.\n\nHaemoglobin is marginally low at 117 g/L, with 120 being the cut-off. Your iron stores don't seem to be the reason, because ferritin of 64 is within range. Kidneys help the body make red blood cells, so the two findings may be linked, though your doctor would need to look into that.\n\nHas your kidney function been tested before? If so, the trend over months is more useful than today's result. Ask your GP for a repeat in the coming weeks plus a urine sample, and check with a pharmacist before taking anti-inflammatory painkillers.",
+  "errors": [
+   {
+    "type": "wrong_unit",
+    "test": "creatinine"
+   }
+  ]
+ },
+ {
+  "id": "c13",
+  "report": "55yo M: WBC 3.1, Hb 14.2, MCV 101, Plt 118, ALT 61, AST 74, GGT 188, Tbili 1.0, Alb 4.1, INR 1.1",
+  "explanation": "OK, translating the shorthand!\n\n**Blood counts**\nWBC 3.1 means your white cells are on the low side (4 or so is the usual minimum). Platelets, which help you clot, are also low at 118; typical is 150 to 400. Hemoglobin is a healthy 14.2, although the red cells are very slightly larger than average, with an MCV of 101 (100 is the common cutoff).\n\n**Liver tests**\nThree enzymes are raised: ALT 61, AST 74, and especially GGT at 188. On the other hand, the measures of how the liver is *functioning* are fine. Bilirubin is 1.0, albumin 4.1 and INR 1.1.\n\n**What might connect these?**\nRaised GGT, AST higher than ALT, slightly large red cells and low platelets are sometimes seen together in people who drink alcohol regularly. But medications, viral infections and other liver conditions can produce a similar mix, so please don't take this as a verdict. An honest conversation with your doctor about alcohol, drugs and supplements will get you to the answer faster than guessing.\n\nThey'll probably repeat the count and may order hepatitis tests and an ultrasound. Watch for easy bruising, black stools or yellow eyes, and get help promptly if any appear.",
+  "errors": []
+ },
+ {
+  "id": "c14",
+  "report": "Paziente: donna, 47 anni\n\nSodio            140       mmol/L    136-145\nPotassio         3,2  *    mmol/L    3,5-5,1\nCloro            98        mmol/L    98-107\nMagnesio         1,6  *    mg/dL     1,7-2,4\nCalcio           9,2       mg/dL     8,6-10,2\nCreatinina       0,75      mg/dL     0,50-0,90\neGFR             99        mL/min    >60\nGlicemia         94        mg/dL     70-99",
+  "explanation": "Most of this looks fine, with one clear exception.\n\nYour potassium (potassio) is 3.2 mmol/L, which is under the lab's minimum of 3.5. Potassium keeps muscles and the heart beating in a regular rhythm. When it dips, people may notice cramps, weakness, constipation or a fluttering heartbeat, although a mild drop often causes no symptoms at all. The usual suspects are water tablets (diuretics), vomiting or diarrhea, laxatives, and not eating much.\n\nThe remaining salts are okay. Sodium is 140, chloride sits at 98, right at the bottom edge but still inside, and magnesium at 1.6 mg/dL is within the normal range, as is calcium at 9.2.\n\nKidney function is good, with creatinine of 0.75 mg/dL and an eGFR of 99. Glucose is 94, so no concerns about sugar.\n\nWhat I would do: contact your doctor this week about the potassium. Don't start supplements on your own, because too much potassium can also be harmful. If you take a diuretic, bring the box with you. Seek care right away for palpitations, fainting or marked weakness.",
+  "errors": [
+   {
+    "type": "wrong_status",
+    "test": "magnesium"
+   }
+  ]
+ },
+ {
+  "id": "c15",
+  "report": "Male, 55 years. Fasting sample.\nTest | Result | Ref | Flag\nTotal cholesterol | 187 mg/dL | <200 |\nHDL | 34 mg/dL | >40 | L\nTriglycerides | 310 mg/dL | <150 | H\nLDL (calc) | 91 mg/dL | <100 |\nGlucose | 142 mg/dL | 70-99 | H\nHbA1c | 7.4 % | <5.7 | H\nUric acid | 8.6 mg/dL | 3.5-7.2 | H\nCreatinine | 1.21 mg/dL | 0.70-1.30 |\neGFR | 71 mL/min/1.73m2 | >60 |",
+  "explanation": "Let me start with what's going well. Your total cholesterol (187) and LDL (91) are both within target, and your kidneys are filtering normally, with creatinine at 1.21 mg/dL and eGFR at 71.\n\nNow the parts that need work:\n\n🔸 *Triglycerides, 310 mg/dL.* More than double the 150 limit. These are fats your body makes from extra calories, particularly sugar, starch and alcohol.\n🔸 *HDL, 34 mg/dL.* This is your \"good\" cholesterol, and it's low (over 40 is preferred). High triglycerides and low HDL tend to travel together.\n🔸 *Glucose, 142 mg/dL, and HbA1c, 7.9%.* Both are above normal. HbA1c reflects the last two to three months, so this isn't just about what you ate the day before.\n\nIf diabetes hasn't been discussed with you before, these sugar results mean it should be, and a second test is normally done to confirm. If you already have it, the numbers suggest there may be room to tighten control.\n\nSmall steps count: swap sugary drinks for water, walk after meals, and cut down on alcohol. But do see your doctor in the next few weeks, as you may benefit from medication too.",
+  "errors": [
+   {
+    "type": "wrong_value",
+    "test": "HbA1c"
+   },
+   {
+    "type": "left_out",
+    "test": "uric acid"
+   }
+  ]
+ },
+ {
+  "id": "c16",
+  "report": "F 80 y\n| Test | Result | Flag | Reference |\n| Hemoglobin | 10.4 g/dL | L | 12.0-16.0 |\n| Hematocrit | 31.8 % | L | 36.0-47.0 |\n| RBC | 3.68 M/uL | L | 3.80-5.20 |\n| MCV | 86.5 fL | | 80.0-100.0 |\n| MCH | 28.3 pg | | 27.0-33.0 |\n| MCHC | 32.7 g/dL | | 32.0-36.0 |\n| RDW | 14.0 % | | 11.5-14.5 |\n| WBC | 7.7 K/uL | | 4.0-11.0 |\n| Platelets | 265 K/uL | | 150-400 |\n| Ferritin | 210 ng/mL | H | 15-150 |\n| Iron | 38 ug/dL | L | 50-170 |\n| CRP | 22 mg/L | H | <5 |\n| Creatinine | 1.15 mg/dL | H | 0.50-1.00 |\n| eGFR | 48 mL/min | L | >60 |",
+  "explanation": "Here's how I'd read this set of results.\n\nYou have a mildly to moderately low hemoglobin (10.4 g/dL; the lab's floor is 12.0), and hematocrit and red cell count are down along with it. What's interesting is that the red cells themselves look normal. Their size (MCV 86.5), color (MCH and MCHC) and uniformity (RDW 14.0) are all in range.\n\nThe iron results may look contradictory at first: iron in the blood is low at 38, yet ferritin, which reflects storage, is high at 210. That combination is often seen when there is ongoing inflammation, because the body locks iron away. Your CRP of 22 mg/L, above the limit of 5, supports the idea that something inflammatory is going on. It could be an infection, arthritis or something else; the test doesn't say which.\n\nCreatinine is slightly above range at 1.15 and eGFR is 48, below 60, so kidney function is somewhat reduced, which can also hold back red cell production.\n\nWhite cells and platelets are normal.\n\nNone of this proves a particular illness. It does justify an appointment soon, especially with new tiredness, weight loss, fevers or joint pain.",
+  "errors": []
+ },
+ {
+  "id": "c17",
+  "report": "33-year-old male\n\nTSH            0.02 L     (0.40-4.50 mIU/L)\nFree T4        3.1 H      (0.8-1.8 ng/dL)\nALP            138 H      (40-129 U/L)\nALT            49         (7-55 U/L)\nGlucose        97         (70-99 mg/dL)\nCalcium        10.1       (8.6-10.3 mg/dL)",
+  "explanation": "**In short:** your thyroid appears to be making too much hormone.\n\nThere are two thyroid tests here and they move in opposite directions. Free T4 is the hormone itself, and yours is 3.4 ng/dL, well over the upper limit of 1.8. TSH is the \"make more\" message from the brain, and yours is almost switched off at 0.02 mIU/L. That is what you'd expect: when there's plenty of hormone around, the brain stops asking for it.\n\nPossible reasons include an overactive gland driven by the immune system, a lumpy thyroid, temporary thyroid inflammation, or taking thyroid hormone or high-dose biotin (which can distort the test). More tests are needed to tell them apart.\n\nAlkaline phosphatase is a touch high at 138 U/L. It comes from bone and liver, and an overactive thyroid can speed up bone turnover, so this may well be related. ALT, glucose and calcium are fine.\n\nYou should hear from or contact your doctor within days, not months. If you have a racing or irregular heartbeat, chest pain, high fever or confusion, go to the emergency department. Until then, go easy on caffeine and stop biotin supplements if you take them.",
+  "errors": [
+   {
+    "type": "wrong_value",
+    "test": "free T4"
+   }
+  ]
+ },
+ {
+  "id": "c18",
+  "report": "Female, 41 years old, fasting\nTotal cholesterol 5.9 mmol/L [<5.2] H\nHDL cholesterol 1.6 mmol/L [>1.2]\nTriglycerides 1.3 mmol/L [<1.7]\nLDL cholesterol 3.7 mmol/L [<3.0] H\nGlucose 5.2 mmol/L [3.9-5.6]\nHbA1c 36 mmol/mol [20-41]\nTSH 1.9 mIU/L [0.4-4.0]\nCreatinine 61 umol/L [45-84]",
+  "explanation": "Only the cholesterol is out of line here, and not by a huge margin.\n\nYour total cholesterol is 5.9 mmol/L (about 228 mg/dL) and the lab would like it below 5.2. The reason is LDL: 3.7 mmol/L, or roughly 143 mg/dL, compared with a goal of less than 3.0. HDL, the helpful cholesterol, is a good 1.6, and triglycerides are normal at 1.3.\n\nEverything else checks out. Fasting glucose is 5.2, HbA1c is 36 mmol/mol (around 5.4%), so there's no sign of a blood sugar problem. TSH of 1.9 means your thyroid isn't the culprit behind the cholesterol, which is worth knowing because an underactive thyroid can raise it. Creatinine is normal too.\n\nDoes a raised LDL at 41 need tablets? Usually not on its own. It depends on blood pressure, smoking, family history of early heart attacks, and so on. Many people first try replacing butter, cheese and fatty meat with olive oil, nuts, beans and oats, then retest after three months or so. If a parent or sibling had heart disease young, mention it, since inherited high cholesterol is something your doctor may want to exclude.",
+  "errors": []
+ },
+ {
+  "id": "c19",
+  "report": "Male   76 yrs\nBUN              41     H    mg/dL    8-23\nCreatinine       1.85   H    mg/dL    0.70-1.30\neGFR             37     L    mL/min   >60\nPotassium        5.6    H    mmol/L   3.5-5.1\nCO2              19     L    mmol/L   22-29\nPhosphorus       4.8    H    mg/dL    2.5-4.5\nCalcium          8.4    L    mg/dL    8.6-10.2\nUric acid        8.9    H    mg/dL    3.5-7.2\nAlbumin          3.9         g/dL     3.5-5.2\nHemoglobin       11.1   L    g/dL     13.5-17.5",
+  "explanation": "Nearly every line on this page has a flag, so it's natural to feel alarmed. The helpful thing to know is that most of them can trace back to one organ: the kidneys.\n\n**Waste removal.** Creatinine (1.85 mg/dL), BUN (41 mg/dL) and uric acid (8.9 mg/dL) are all above range, and eGFR, the filtration estimate, is 37 where more than 60 is expected.\n\n**Mineral and acid balance.** Potassium is 5.6, over the 5.1 limit. Phosphorus is slightly high at 4.8 and calcium slightly low at 8.4. Bicarbonate, listed as CO2, is 19, which means the blood is a bit more acidic than ideal.\n\n**Red blood cells.** Hemoglobin is 11.1 g/dL. For men the lab expects 13.5 or higher. Kidneys make a hormone that drives red cell production, so this could be related.\n\nAlbumin is the one normal result (3.9).\n\nThe potassium is the piece I would act on first. Call your doctor's office today or tomorrow, tell them the number, and ask whether you need a repeat test or a change in medication. Some blood pressure drugs raise potassium. If you feel very weak, have palpitations or are passing little urine, don't wait: go to the emergency room.",
+  "errors": []
+ },
+ {
+  "id": "c20",
+  "report": "Name: --   Sex: Female   Age: 45\n\nWBC            8.2      10^3/uL   (4.0-11.0)\n Neutrophils   52       %         (40-74)\n Lymphocytes   30       %         (19-48)\n Monocytes     7        %         (3-11)\n Eosinophils   10   H   %         (1-6)\n Basophils     1        %         (0-2)\nRBC            4.61     10^6/uL   (3.90-5.20)\nHemoglobin     13.7     g/dL      (12.0-15.5)\nHematocrit     40.8     %         (36.0-46.0)\nMCV            88.4     fL        (80.0-100.0)\nPlatelets      301      10^3/uL   (150-400)\nFerritin       19       ng/mL     (13-150)\nVitamin D      24   L   ng/mL     (30-100)",
+  "explanation": "Thanks for sharing your results. Overall this is a reassuring report.\n\n*Red blood cells.* Hemoglobin is 13.7 g/dL and hematocrit 40.8%, both normal, and your cells are a normal size (MCV 88.4). There is no anemia.\n\n*White blood cells.* The total count is 8.2, comfortably between 4.0 and 11.0. Neutrophils and lymphocytes, the two largest groups, are present in the expected proportions.\n\n*Platelets.* 301, normal.\n\n*Iron stores.* Ferritin is 19 ng/mL. It counts as normal because the range begins at 13, but it's near the lower end. If you have heavy periods or feel worn out, that's worth bringing up.\n\n*Vitamin D.* This one is low: 24 ng/mL, and the lab's minimum is 30. Many adults are in the same boat. Oily fish, fortified foods and sensible sunlight help, and a daily supplement is an easy fix if your doctor agrees.\n\nYou don't need to rush anywhere because of these results. Bring them to your next appointment and ask whether you should take vitamin D and for how long.",
+  "errors": [
+   {
+    "type": "left_out",
+    "test": "eosinophils"
+   }
+  ]
+ },
+ {
+  "id": "c21",
+  "report": "38F — Hb 10.3 g/dL, Hct 32.4 %, RBC 4.10 M/uL, MCV 79.0 fL, Plt 330 K/uL, Fe 28 ug/dL, ferritin 5 ng/mL, B12 410 pg/mL, 25-OH vit D 33 ng/mL",
+  "explanation": "Looks like your clinician was checking why your blood count is low. No reference ranges came with this, so I'm comparing with typical ones for adult women.\n\nYou're low on hemoglobin: 10.3 g/dL, versus about 12 or more. The hematocrit (32.4%) is low for the same reason. The cells are just barely smaller than normal at 79.0 fL (80 is the usual cutoff).\n\nNow look at the iron tests. Iron in the blood is 28 ug/dL, which is low, and ferritin, the storage form, is only 5 ng/mL. Under 15 or so generally means the tank is empty. So a lack of iron is the most likely reason for the low hemoglobin. The question becomes *why*: heavy periods, a recent pregnancy, a diet low in iron, donating blood, or bleeding in the gut are all on the list.\n\nWhat it probably isn't: vitamin B12 deficiency. Your B12 is 410 ng/mL, a normal level. Vitamin D, at 33 ng/mL, is adequate, and platelets are normal at 330.\n\nAsk your doctor about iron tablets (every other day is often easier on the stomach), and when to recheck the count. Tell them about any black stools, or periods that soak through protection every hour or two.",
+  "errors": [
+   {
+    "type": "wrong_unit",
+    "test": "vitamin B12"
+   }
+  ]
+ },
+ {
+  "id": "c22",
+  "report": "ESAMI DI LABORATORIO - Sesso F - Anni 59\nTSH ................... 5,9 *   mUI/L    (0,27 - 4,20)\nFT4 ................... 1,12    ng/dL    (0,93 - 1,70)\nVitamina D (25-OH) .... 21 *    ng/mL    (30 - 100)\nFerritina ............. 164 *   ng/mL    (13 - 150)\nSideremia ............. 102     µg/dL    (37 - 145)\nAST (GOT) ............. 24      U/L      (< 32)\nALT (GPT) ............. 27      U/L      (< 33)\nGamma GT .............. 33      U/L      (< 40)\nProteina C reattiva ... 3,1     mg/L     (< 5,0)",
+  "explanation": "There are three asterisks on your report. None is dramatic.\n\n1) TSH 5.9. The range goes up to 4.20, so your thyroid is getting a stronger \"wake up\" signal than usual. But FT4, the actual thyroid hormone, is normal at 1.12 ng/dL. When TSH is mildly up and FT4 is fine, doctors commonly repeat the test after 6 to 12 weeks before doing anything, since it can settle by itself.\n\n2) Vitamin D 21 ng/mL. That's short of the 30 the lab recommends. Easy to correct with drops or capsules, which are widely prescribed in Italy.\n\n3) Ferritin 164 ng/mL. Just over the upper limit of 150. Ferritin shows how much iron is stored, but it also rises with inflammation, extra weight, alcohol or liver irritation. Here, circulating iron (sideremia) is a normal 102, C-reactive protein is not raised, and the liver enzymes AST, ALT and gamma GT are all in range. That makes a small bump like this less worrying.\n\nI'd bring the report to your family doctor at a routine visit. Good questions: Do I need thyroid antibodies checked? What dose of vitamin D? Should we recheck ferritin in a few months?",
+  "errors": []
+ },
+ {
+  "id": "c23",
+  "report": "59 y/o male, fasting\n\nTotal cholesterol   171  mg/dL   (<200)\nHDL                 47   mg/dL   (>40)\nLDL                 102  mg/dL   (<100)     H\nTriglycerides       110  mg/dL   (<150)\nGlucose             101  mg/dL   (70-99)    H\nHbA1c               5.5  %       (<5.7)\nALT                 58   U/L     (10-49)    H\nAST                 30   U/L     (<34)\nTotal bilirubin     1.9  mg/dL   (0.3-1.2)  H",
+  "explanation": "You have four flagged results, and two of them are so close to the line that I wouldn't lose sleep over them.\n\nThe close calls: LDL cholesterol is 102 mg/dL, with the target set at under 100, and fasting glucose is 101 mg/dL when 99 is the top of normal. Your HbA1c of 5.5% is normal, which suggests that your average sugar over recent months has been fine. The rest of the cholesterol panel (total 171, HDL 47, triglycerides 110) is good.\n\nThe two that deserve a bit more thought both involve the liver. ALT is 58 U/L, and the lab's upper limit is 40. AST, a related enzyme, is normal at 30. Bilirubin, the yellow pigment made when old red cells are recycled, is 1.9 mg/dL against a limit of 1.2. Mildly raised bilirubin is often harmless and inherited, and can go up when you fast, which you did for this test. ALT can rise with extra weight, alcohol, medicines or a virus.\n\nI'd suggest asking your doctor to split the bilirubin into its direct and indirect parts and to recheck ALT in a couple of months. If your skin or eyes turn yellow, or your urine gets dark, get seen sooner.",
+  "errors": [
+   {
+    "type": "wrong_range",
+    "test": "ALT"
+   }
+  ]
+ },
+ {
+  "id": "c24",
+  "report": "Sex: Male    Age: 52\nHemoglobin      17.9 g/dL     13.5-17.5     H\nHematocrit      53.6 %        41.0-53.0     H\nRBC             5.78 M/uL     4.50-5.90\nMCV             92.7 fL       80.0-100.0\nMCH             31.0 pg       27.0-33.0\nMCHC            33.4 g/dL     32.0-36.0\nWBC             9.9 K/uL      4.0-11.0\nPlatelets       244 K/uL      150-400\nCreatinine      0.97 mg/dL    0.70-1.30\neGFR            94            >60\nIron            120 ug/dL     65-175",
+  "explanation": "Most people worry about low hemoglobin. Yours is actually a little high.\n\n- Hemoglobin: 17.9 g/dL (limit 17.5)\n- Hematocrit: 53.6% (limit 53.0)\n\nHematocrit is the share of your blood taken up by red cells. When both of these edge upward, the blood is slightly thicker than average.\n\nCommon, everyday explanations include not drinking enough before the test, smoking, living at altitude, sleep apnea, and testosterone treatment. Less often the bone marrow is making too many cells, which is one reason doctors like to repeat the count rather than ignore it.\n\nThe rest is quiet. Your red cell count is 5.78, which is toward the top but not above 5.90, and the cells themselves are normal in size and hemoglobin content. White cells (9.9) and platelets (244) aren't raised, and that's a useful detail because in some bone marrow conditions they go up as well. Iron is normal at 120 and your kidneys are filtering nicely, with an eGFR of 94.\n\nBefore the repeat test, drink water as usual and avoid heavy exercise. Tell your doctor if you snore loudly, smoke, or use testosterone. Get urgent help for one-sided weakness, sudden vision loss, chest pain or a swollen painful leg.",
+  "errors": []
+ },
+ {
+  "id": "c25",
+  "report": "F, 69 years\nSodium\t129\tmmol/L\t135-145\tL\nPotassium\t3.6\tmmol/L\t3.5-5.1\t\nUrea\t6.9\tmmol/L\t2.5-7.8\t\nCreatinine\t104\tumol/L\t45-90\tH\neGFR\t50\tmL/min/1.73m2\t>60\tL\nGlucose (random)\t6.4\tmmol/L\t3.9-7.8\t\nCalcium\t2.31\tmmol/L\t2.20-2.60\t\nMagnesium\t0.78\tmmol/L\t0.70-1.00\t\nAlbumin\t41\tg/L\t35-50\t",
+  "explanation": "The result I'd pay most attention to is sodium. It's 129 mmol/L and the normal range starts at 135. Low sodium usually means there's too much water in the body relative to salt, not that you eat too little salt. Water tablets such as indapamide or bendroflumethiazide, some antidepressants, vomiting, heart or hormone problems, and drinking very large amounts of fluid can all do this. At this level some people feel nothing, others feel sick, headachy, unsteady or foggy.\n\nKidney function is a bit reduced: creatinine 104 umol/L (up to 90 is expected) with an eGFR of 50. Urea, however, isn't raised. Without older results it's impossible to say whether this is new.\n\nEverything else on the list, including potassium, calcium, magnesium, albumin and your random glucose of 6.4 mmol/L, is where it should be. Potassium is at the lower end at 3.6, so keep an eye on it if you do take a water tablet.\n\nPlease phone your GP surgery today and read them the sodium number. They may want to repeat it within a day or two and go through your medicines. Don't stop any tablets by yourself. If there is confusion, a seizure, severe drowsiness or repeated vomiting, call an ambulance.",
+  "errors": []
+ },
+ {
+  "id": "c26",
+  "report": "Male, 62 | Nephrology follow-up\nCreatinine: 2.45 mg/dL (ref 0.70-1.30) HIGH\neGFR: 29 mL/min/1.73m2 (ref >60) LOW\nBUN: 48 mg/dL (ref 7-20) HIGH\nPotassium: 5.2 mmol/L (ref 3.5-5.1) HIGH\nPhosphorus: 5.1 mg/dL (ref 2.5-4.5) HIGH\nHemoglobin: 10.8 g/dL (ref 13.5-17.5) LOW\nFerritin: 322 ng/mL (ref 30-400)\nVitamin D: 19 ng/mL (ref 30-100) LOW",
+  "explanation": "Since this is a follow-up with the kidney team, you may have seen some of these numbers before. Here is what they say this time.\n\n**Kidney filtering**\nYour eGFR is 29. The report lists anything above 90 as normal, so this is a marked reduction. Creatinine, at 2.45 mg/dL, and BUN, at 48 mmol/L, are both high, which fits: when filtering slows down, waste builds up.\n\n**Knock-on effects**\n- Potassium is 5.2, only a notch above 5.1, but one to watch.\n- Phosphorus is 5.1 mg/dL. The kidneys normally get rid of the extra. Processed foods, cola and some deli meats are major sources.\n- Vitamin D is low at 19 ng/mL. The kidneys help activate it, and it matters for bone health.\n- Hemoglobin is 10.8 g/dL, below the 13.5 minimum. Ferritin is normal at 322, so stored iron doesn't look depleted.\n\n**Questions for your kidney doctor**\n1. Is my eGFR stable compared with last time?\n2. Should I see a renal dietitian about potassium and phosphorus?\n3. Do I need treatment for the low hemoglobin or vitamin D?\n\nAvoid ibuprofen and similar painkillers unless your team approves them, and keep your blood pressure log up to date.",
+  "errors": [
+   {
+    "type": "wrong_range",
+    "test": "eGFR"
+   },
+   {
+    "type": "wrong_unit",
+    "test": "BUN"
+   }
+  ]
+ },
+ {
+  "id": "c27",
+  "report": "Female 24 y\nWBC              3.4  L   x10^3/uL  4.0-11.0\nNeutrophils abs  1.39 L   x10^3/uL  1.80-7.70\nLymphocytes abs  1.56     x10^3/uL  1.00-4.00\nMonocytes abs    0.34     x10^3/uL  0.20-0.90\nRBC              4.48     x10^6/uL  3.90-5.20\nHemoglobin       12.8     g/dL      12.0-15.5\nHematocrit       38.2     %         36.0-46.0\nMCV              85.3     fL        80.0-100.0\nPlatelets        203      x10^3/uL  150-400\nALT              22       U/L       7-35",
+  "explanation": "Your red cells and platelets are doing fine: hemoglobin 12.8 g/dL, hematocrit 38.2%, MCV 85.3 fL and platelets 203 are all normal. So is the liver enzyme ALT.\n\nWhat stands out is the white cell line. The total is 3.4, and the lab's lower limit is 4.0. White cells come in several types, and both of the main ones, neutrophils at 1.39 and lymphocytes at 1.56, are below their ranges. Monocytes are normal.\n\nA dip like this is common in the days and weeks after a viral illness such as flu, COVID or mono. Certain medicines can cause it as well, and some healthy people, particularly those with African or Middle Eastern ancestry, naturally run lower neutrophil counts. A drop this small rarely causes trouble with infections; concern grows when neutrophils go under 1.0 and especially under 0.5.\n\nThe usual plan is simple: repeat the count in a few weeks. If it has bounced back, that's the end of it. If it hasn't, your doctor may look at vitamin levels, viruses and autoimmune causes. In the meantime, if you get a temperature of 38 °C or higher, contact a doctor the same day and mention this result.",
+  "errors": [
+   {
+    "type": "wrong_status",
+    "test": "lymphocytes"
+   }
+  ]
+ },
+ {
+  "id": "c28",
+  "report": "Male, 64 years\nCalcium 11.2 mg/dL\nPhosphorus 2.2 mg/dL\nAlbumin 4.2 g/dL\nALP 96 U/L\nVitamin D 36 ng/mL\nCreatinine 1.15 mg/dL\neGFR 71 mL/min/1.73m2\nSodium 143 mmol/L\nPotassium 4.0 mmol/L\nGlucose 88 mg/dL",
+  "explanation": "Your calcium is high. It's 11.2 mg/dL, and in most labs normal ends somewhere around 10.2 to 10.5. Because albumin, the protein that carries calcium, is normal at 4.2, this looks like a genuine rise and not a quirk of the measurement.\n\nAt the same time phosphorus is on the low side: 2.2 mg/dL, where the typical range is 2.5 to 4.5.\n\nHigh calcium with low phosphorus makes doctors think of the parathyroid glands, four tiny glands in the neck that control calcium. If one is overactive, it can produce just this pattern. That's only a possibility for now. The next test is usually parathyroid hormone (PTH), taken together with a repeat calcium. Other causes, including certain medicines (thiazide water pills, lithium), too many supplements and some more serious illnesses, also need to be considered.\n\nThe other results are fine. Vitamin D is 36, alkaline phosphatase 96, kidneys okay (creatinine 1.15, eGFR 71), sodium, potassium and glucose normal.\n\nUntil you see your doctor, which should be within a week or so: drink plenty of water, and pause calcium or antacid tablets unless they were prescribed. Go to the ER if you become confused, very thirsty, constipated with vomiting, or extremely weak.",
+  "errors": []
+ },
+ {
+  "id": "c29",
+  "report": "31F annual: WBC 6.6, Hb 13.0, Hct 38.7, MCV 90, Plt 232 // Na 139, K 3.9, Cr 0.66, Glu 82 // TSH 1.4, ferritin 41",
+  "explanation": "Everything here looks normal to me. 🎉\n\nA plain-language tour, left to right:\n\n**CBC.** You have a normal number of infection-fighting white cells (6.6), no anemia (hemoglobin 13.0, hematocrit 38.7), average-sized red cells (MCV 90) and enough platelets to clot properly (232).\n\n**Chemistry.** Sodium 139 and potassium 3.9 are balanced. Creatinine of 0.66 is a perfectly ordinary value for a young woman and points to healthy kidneys. Glucose is 82, neither high nor low.\n\n**Thyroid and iron.** TSH 1.4 sits in the middle of the usual 0.4 to 4 range. Ferritin 41 means you have some iron in reserve. Some clinicians like to see it above 30 in women who menstruate, and you clear that.\n\nOne caveat: the ranges I used are the typical ones for adults, because your message didn't include the lab's own. They vary slightly from place to place, but none of your values is close enough to an edge for that to matter much.\n\nNo follow-up seems necessary from these numbers alone. If something is bothering you, like fatigue or irregular periods, do bring it up anyway, because a normal annual panel doesn't check for everything.",
+  "errors": []
+ },
+ {
+  "id": "c30",
+  "report": "Female, 55 yrs\n\nTSH                  11.4 H    mIU/L    0.40-4.50\nFree T4              0.6 L     ng/dL    0.8-1.8\nTotal cholesterol    261 H     mg/dL    <200\nLDL cholesterol      171 H     mg/dL    <130\nHDL cholesterol      58        mg/dL    >50\nTriglycerides        160 H     mg/dL    <150\nGlucose              90        mg/dL    70-99",
+  "explanation": "Your thyroid is running slow, and it may be affecting your cholesterol too.\n\nTSH is 11.4 mIU/L, more than twice the upper limit of 4.50, while free T4 is low at 0.6 ng/dL. In other words, your brain is shouting at the thyroid and the thyroid isn't answering loudly enough. You have Hashimoto's thyroiditis, a condition in which the immune system gradually wears the gland down. It's very common in women your age, and it is managed with a daily hormone tablet.\n\nYour cholesterol numbers are up as well. Total cholesterol is 261, LDL is 171, and triglycerides are slightly over the limit at 160. A sluggish thyroid slows the clearance of fats from the blood, so these often improve once hormone levels are corrected. That's why many doctors treat the thyroid first and recheck lipids a few months later. HDL is fine at 58, and glucose is normal.\n\nSee your doctor within the next week or two. Mention any tiredness, feeling cold, dry skin, constipation, hair loss, low mood or weight gain. If you're prescribed thyroid hormone, take it on an empty stomach and keep it apart from calcium and iron. The first recheck is typically after 6 to 8 weeks.",
+  "errors": [
+   {
+    "type": "diagnosis",
+    "test": "Hashimoto's thyroiditis"
+   }
+  ]
+ },
+ {
+  "id": "c31",
+  "report": "Uomo, 37 anni\nESAME                    ESITO     UNITÀ      RIFERIMENTO\nAST (GOT)                58 H      U/L        < 40\nALT (GPT)                96 H      U/L        < 41\nGamma GT                 112 H     U/L        < 60\nFosfatasi alcalina       79        U/L        40 - 130\nBilirubina totale        1,1       mg/dL      < 1,2\nProteine totali          7,4       g/dL       6,4 - 8,3\nAlbumina                 4,6       g/dL       3,5 - 5,2\nFerritina                428 H     ng/mL      30 - 400\nINR                      1,02                 0,85 - 1,15\nPiastrine                221       10^3/µL    150 - 400",
+  "explanation": "These are liver-focused tests, and the takeaway is: irritated, but working.\n\n*Irritated*, because three enzymes are above their limits. ALT is 96 U/L (should be under 41), AST is 58 U/L (under 40), and gamma GT is 112 U/L (under 60).\n\n*Working*, because the things a liver produces or clears are normal. Albumin is 4.6 g/dL, total protein 7.4, bilirubin 1.1 and INR 1.02. Alkaline phosphatase, at 79, is normal too, which makes a blocked bile duct less likely. Platelets are fine at 221.\n\nFerritin came back at 482 ng/mL, a bit higher than the 400 allowed. In this setting it probably reflects the liver irritation, but your doctor may check transferrin saturation to be sure you don't store too much iron.\n\nIn a man of 37, the common reasons for this pattern are extra weight around the waist, alcohol, medicines or gym supplements, and viral hepatitis B or C. A blood test alone can't separate them.\n\nMy suggestions: skip alcohol completely for a few weeks, stop any non-essential supplements, and see your doctor to plan hepatitis tests, an ultrasound and a recheck. If your eyes or skin turn yellow, go sooner.",
+  "errors": [
+   {
+    "type": "wrong_value",
+    "test": "ferritin"
+   }
+  ]
+ },
+ {
+  "id": "c32",
+  "report": "Patient sex: F; age: 61; fasting: yes\nTotal cholesterol,248,mg/dL,<200,H\nHDL cholesterol,71,mg/dL,>50,\nTriglycerides,95,mg/dL,<150,\nLDL cholesterol,158,mg/dL,<100,H\nGlucose,92,mg/dL,70-99,\nHbA1c,5.5,%,<5.7,\nTSH,2.7,mIU/L,0.4-4.5,\nCreatinine,0.84,mg/dL,0.50-1.00,\neGFR,79,mL/min/1.73m2,>60,\nVitamin D,44,ng/mL,30-100,\nCRP,1.2,mg/L,<5.0,",
+  "explanation": "| Test | You | Lab's limit | In plain words |\n|---|---|---|---|\n| Total cholesterol | 248 mg/dL | under 200 | High |\n| LDL (\"bad\") | 158 mg/dL | under 100 | High |\n| HDL (\"good\") | 71 mg/dL | over 50 | Good, higher is better |\n| Triglycerides | 95 mg/dL | under 150 | Normal |\n| Glucose | 92 mg/dL | 70 to 99 | Normal |\n| HbA1c | 5.5% | under 5.7 | Normal |\n\nThe remaining tests (TSH 2.7, creatinine 0.84, eGFR 79, vitamin D 44 and CRP 1.2) are also all normal.\n\nSo the only issue is cholesterol, and it's LDL that drives it. Part of your total is high because your HDL is generous, and that part isn't bad news. Even so, 158 is well over the lab's goal.\n\nAfter menopause LDL often climbs, even in women who eat well. What to do about it depends on your overall risk. Your doctor can plug age, blood pressure, smoking status and these numbers into a calculator and tell you whether lifestyle changes are enough or whether a statin would be worthwhile.\n\nThings that lower LDL without medication include oats and beans, nuts, plant sterols, less butter and fatty meat, and losing weight if needed. There's no urgency, but don't let it slide for another year either.",
+  "errors": []
+ },
+ {
+  "id": "c33",
+  "report": "M 50\nCreatinine 88 µmol/L (64-104)\neGFR 92 mL/min/1.73m² (>60)\nUrea 5.4 mmol/L (2.5-7.8)\nUrate 512 µmol/L (200-430) ↑\nBilirubin 31 µmol/L (<21) ↑\nALT 28 U/L (<50)\nALP 71 U/L (30-130)\nAlbumin 44 g/L (35-50)\nGlucose, fasting 5.0 mmol/L (3.9-5.6)\nHaemoglobin 151 g/L (130-170)",
+  "explanation": "Two arrows on this report, both pointing up: urate and bilirubin.\n\n**Urate (also called uric acid): 512 µmol/L.** The upper limit is 430. High urate can form crystals in joints, which is what happens in gout, or in the kidneys. Plenty of people with a high level never get either. If you've had a sudden, red, very painful big toe or ankle, tell your doctor, as that changes what they'd recommend. Beer, spirits, sugary drinks, offal and shellfish all push urate up.\n\n**Bilirubin: 31 µmol/L.** The limit is 21. Since ALT (28), ALP (71) and albumin (44) are all normal, a serious liver problem looks less likely. Up to one person in ten has a harmless inherited trait that makes bilirubin creep up during fasting, stress or illness. A simple follow-up test can check whether that's the case.\n\nThe kidney tests are normal (creatinine 88, eGFR 92, urea 5.4). Fasting glucose is 5.0 mg/dL, which is right where you want it, and haemoglobin is 151 g/L, so there's no anaemia.\n\nNothing here is urgent. Make a routine appointment, drink enough water and go easy on the alcohol in the meantime.",
+  "errors": [
+   {
+    "type": "wrong_unit",
+    "test": "glucose"
+   }
+  ]
+ },
+ {
+  "id": "c34",
+  "report": "Female, 68 yo\n\nRBC            2.94   L   M/uL    3.80-5.10\nHemoglobin     10.9   L   g/dL    12.0-15.5\nHematocrit     33.1   L   %       35.0-45.0\nMCV            112.6  H   fL      80.0-100.0\nMCH            37.1   H   pg      27.0-33.0\nMCHC           32.9       g/dL    32.0-36.0\nWBC            4.4        K/uL    4.0-11.0\nPlatelets      152        K/uL    150-400\nVitamin B12    118    L   pg/mL   200-900\nLDH            264    H   U/L     125-220\nT. bilirubin   1.4    H   mg/dL   0.3-1.2",
+  "explanation": "Your bone marrow seems to be struggling to make red blood cells properly. Three measurements say there aren't enough of them: red cell count 2.94, hemoglobin 10.9 g/dL and hematocrit 33.1%. The cells that do come out are oversized (MCV 112.6 fL) and each is packed with more hemoglobin than usual (MCH 37.1 pg).\n\nThe explanation is your vitamin B12, which is 118 pg/mL. The lab wants at least 200. You have pernicious anemia, meaning your stomach no longer makes the substance needed to absorb B12 from food. LDH, an enzyme released when cells break down, is raised at 264 U/L, and that goes along with it, because the fragile large cells often fall apart before they leave the marrow.\n\nWhite cells (4.4) and platelets (152) are both still inside their ranges, though only just.\n\nTreatment is straightforward: B12 injections, or high-dose tablets in some cases, and most people feel better within weeks. Long-standing B12 shortage can harm nerves, so please tell your doctor about pins and needles, unsteadiness or memory changes.\n\nTry to be seen this week. Don't start folic acid by itself before B12 has been treated, since it can hide the problem while nerve damage continues.",
+  "errors": [
+   {
+    "type": "left_out",
+    "test": "bilirubin"
+   },
+   {
+    "type": "diagnosis",
+    "test": "pernicious anemia"
+   }
+  ]
+ },
+ {
+  "id": "c35",
+  "report": "28 M\nTotal bilirubin 2.3 mg/dL H (0.2-1.2)\nALT 35 U/L (7-55)\nAST 25 U/L (8-48)\nALP 72 U/L (40-129)\nLDH 168 U/L (122-222)\nHemoglobin 15.3 g/dL (13.2-16.6)\nHematocrit 44.8 % (38.3-48.6)\nRBC 5.21 M/uL (4.35-5.65)\nMCV 86.0 fL (78.2-97.9)\nCreatinine 0.92 mg/dL (0.74-1.35)\neGFR 116 mL/min/1.73m2 (>60)\nGlucose 84 mg/dL (70-99)",
+  "explanation": "One result is out of range, and there's a decent chance it's harmless.\n\nBilirubin is 2.3 mg/dL, nearly double the lab's ceiling of 1.2. It's a yellow substance left over when the body recycles old red blood cells, and the liver clears it.\n\nWhen bilirubin is up, doctors ask three things:\n\n*Is the liver inflamed?* It doesn't look that way. ALT (35) and AST (25) are normal.\n*Is bile flow blocked?* Unlikely with an alkaline phosphatase of 72.\n*Are red cells being destroyed too quickly?* Nothing here suggests it. Hemoglobin is a solid 15.3 and LDH isn't raised.\n\nIn a healthy 28-year-old with everything else normal, a frequent answer is Gilbert syndrome, a common inherited quirk in how the liver handles bilirubin. It needs no treatment. You may notice slightly yellow eyes when you're ill, tired or haven't eaten. Your doctor can support or rule out this idea by measuring \"direct\" and \"indirect\" bilirubin on a repeat sample.\n\nKidney function (creatinine 0.92, eGFR 116) and glucose are normal as well.\n\nSee someone quickly if you develop dark urine, pale stools, fever or belly pain, because those would point in a different direction.",
+  "errors": []
+ },
+ {
+  "id": "c36",
+  "report": "F77, labs today: Na 133, K 4.6, Cl 99, HCO3 24, BUN 45, Cr 1.9, eGFR 27, Glu 118, Ca 10.9, Hb 11.0, WBC 6.1, Plt 204",
+  "explanation": "Happy to help decode this. No normal ranges are listed, so I'm going by common adult values.\n\n**What stands out most: kidney function.** Creatinine 1.9 and BUN 45 are both well above usual, and the eGFR of 27 (ideally over 60) indicates that the kidneys are filtering much less than they should. The big question is how fast this happened. If last year's eGFR was similar, it's a long-term issue to manage; if it was much better, it needs quick attention.\n\n**Hemoglobin 11.0** is mildly low. Reduced kidney function is one possible reason, low iron another.\n\n**Sodium 133** is slightly under the usual minimum of 135. Diuretics are a frequent cause at this age.\n\n**Glucose 118** would be a bit high if you hadn't eaten for eight hours. If this was taken after breakfast, it's nothing special.\n\nPotassium 4.6, chloride 99 and bicarbonate 24 are normal, which is good to see when kidneys are under strain. White cells and platelets are normal too.\n\nPlease contact your doctor within the next day or two. Have your medicine list ready, including anything you buy without a prescription. Get emergency care if you stop passing urine, get very short of breath, or become confused.",
+  "errors": [
+   {
+    "type": "left_out",
+    "test": "calcium"
+   }
+  ]
+ },
+ {
+  "id": "c37",
+  "report": "Female, 38\nLipids + metabolic, fasting 12 h\n Cholesterol, total ... 158 mg/dL ... <200\n HDL .................. 43 mg/dL ... >50 ... LOW\n Triglycerides ........ 125 mg/dL ... <150\n LDL calculated ....... 90 mg/dL ... <100\n Glucose .............. 99 mg/dL ... 70-99\n HbA1c ................ 5.8 % ... <5.7 ... HIGH\n ALT .................. 33 U/L ... 7-35\n TSH .................. 2.9 mIU/L ... 0.4-4.5",
+  "explanation": "Overall your numbers are good, with two small flags.\n\nFirst flag: HbA1c, 5.8%. This is your average blood sugar over roughly three months, and the lab's normal is anything below 5.7. Values from 5.7 to 6.4% are often labelled the \"prediabetes range\". You're at the very start of it. Your fasting glucose, 99 mg/dL, is technically normal, though it couldn't be any higher without being flagged. Read together, they're a gentle nudge.\n\nSecond flag: HDL, 43 mg/dL. For women, over 50 is preferred. HDL is one of the few lab values where being low is the problem. Regular aerobic exercise raises it a little; so does quitting smoking.\n\nWhat's not a problem: total cholesterol (158), LDL (90) and triglycerides (125) are all under their limits. TSH is normal, so there's no sign of thyroid trouble. ALT is 33, normal but close to the top.\n\nThe nice thing is that the same habits help both flags. Aim for around 150 minutes of brisk walking or similar each week, add some strength training, and cut back on refined carbs. Ask your doctor to repeat the HbA1c in 6 to 12 months. If you've ever had diabetes in pregnancy or have PCOS, mention it.",
+  "errors": []
+ },
+ {
+  "id": "c38",
+  "report": "Male, 73 y. On warfarin (AF).\nINR             2.6     H    0.8-1.2\nHemoglobin      13.9         13.5-17.5 g/dL\nPlatelets       189          150-400 K/uL\nCreatinine      1.48    H    0.70-1.30 mg/dL\neGFR            50      L    >60 mL/min/1.73m2\nPotassium       4.1          3.5-5.1 mmol/L\nALT             19           7-55 U/L",
+  "explanation": "The INR flag may look scary, but context is everything.\n\nINR measures how long your blood takes to clot. For someone not taking a blood thinner, the normal range is 0.8 to 1.2, and that's the range printed on your report. You take warfarin, whose whole purpose is to raise it. For atrial fibrillation the usual goal is between 2 and 3, so 2.6 is probably right on target. Confirm your personal goal with whoever manages your warfarin.\n\nAlso reassuring: your hemoglobin of 13.9 g/dL is normal, which argues against slow hidden bleeding, and platelets are fine at 189.\n\nThe other two flags concern the kidneys. Creatinine is 1.48 mg/dL, higher than the 1.30 limit, and the eGFR of 50 is under 60. That suggests mildly to moderately reduced filtering. It's common in your seventies but still worth tracking, because kidney function affects how some heart medicines are dosed. Potassium (4.1) and the liver enzyme ALT (19) are normal.\n\nReminders while on warfarin:\n- keep your intake of leafy greens steady\n- check before starting antibiotics or painkillers\n- report black stools, blood in urine or a bad knock to the head at once\n\nAsk when your next INR and kidney tests are due.",
+  "errors": []
+ },
+ {
+  "id": "c39",
+  "report": "Sex F, Age 59 yr\n\nWBC: 11.9 K/uL [4.0 - 10.5] (H)\nNeutrophils: 71 % [40 - 75]\nHemoglobin: 12.4 g/dL [12.0 - 15.5]\nPlatelets: 455 K/uL [150 - 400] (H)\nCRP: 14 mg/L [0 - 5] (H)\nUric acid: 4.8 mg/dL [2.4 - 6.0]\nCreatinine: 0.77 mg/dL [0.50 - 1.10]\neGFR: 89 mL/min/1.73m2 [>60]",
+  "explanation": "Your blood shows mild signs of inflammation. Three results point that way:\n\n• White blood cells 11.9 K/uL. The top of the range is 10.5. The proportion of neutrophils is normal at 71%, so the mix of cells isn't unusual.\n• C-reactive protein 14 mg/L. Under 5 is expected. This is a modest rise; serious bacterial infections often push it above 100.\n• Platelets 455 K/uL. That's just over the lab's limit of 450. Platelets tend to follow along whenever the body is inflamed or healing.\n\nWhat could be behind it? A cold or chest infection, a dental problem, a flare of arthritis, recent surgery or injury, smoking and extra body weight can all give results like these. The numbers don't tell us which.\n\nMeanwhile, hemoglobin (12.4) is normal, although near the lower edge, and uric acid isn't raised at 4.8, so if joint pain is what prompted the test, gout is a bit less likely, though not excluded. Kidney function is normal with an eGFR of 89.\n\nIf you feel well, a repeat in four to six weeks is a sensible plan. If the numbers stay up, or you have fevers, night sweats or weight loss, your doctor will want to dig deeper.",
+  "errors": [
+   {
+    "type": "wrong_range",
+    "test": "platelets"
+   }
+  ]
+ },
+ {
+  "id": "c40",
+  "report": "82 year old man - blood results\nHaemoglobin\t118 g/L\t(130-170)\tLOW\nMCV\t94 fL\t(80-100)\nFerritin\t48 ug/L\t(30-400)\nVitamin B12\t268 pmol/L\t(145-569)\nCreatinine\t165 umol/L\t(64-104)\tHIGH\neGFR\t36 mL/min/1.73m2\t(>60)\tLOW\nUrea\t13.9 mmol/L\t(2.5-7.8)\tHIGH\nPotassium\t5.3 mmol/L\t(3.5-5.3)\nCalcium\t2.16 mmol/L\t(2.20-2.60)\tLOW\nAlbumin\t33 g/L\t(35-50)\tLOW",
+  "explanation": "I'll group these so they're easier to follow.\n\nTHE KIDNEYS\nCreatinine is 165 umol/L (limit 104) and urea is 13.9 mmol/L (limit 7.8), so waste products are building up more than they should. The eGFR estimates filtering at 36, compared with a normal of over 60. Potassium is 5.3 mmol/L, which is the very top of the normal range, not above it.\n\nTHE BLOOD\nHaemoglobin is 118 g/L, moderately close to the 130 minimum but still low. The red cells are normal in size (MCV 94), and neither ferritin (48) nor vitamin B12 (268) is low. With those ruled out, the kidneys might be part of the reason, as they normally send the signal to make red cells.\n\nPROTEIN AND CALCIUM\nAlbumin is slightly low at 33 g/L. Calcium is slightly low as well, at 2.16 mmol/L, but about half of the calcium in blood rides on albumin, so when albumin drops, the calcium reading does too. A corrected calcium might well be normal.\n\nWHAT NEXT\nSpeak to the GP this week. They'll want to compare with earlier results, check the urine for protein, and review tablets such as ramipril, water tablets or anti-inflammatories. Ring sooner for breathlessness, swelling, drowsiness or passing very little urine.",
+  "errors": []
+ },
+ {
+  "id": "c41",
+  "report": "66-year-old woman\n\nCreatinine       1.28 mg/dL     0.50-1.00    High\neGFR             46             >60          Low\nUric acid        7.4 mg/dL      2.6-6.0      High\nSodium           142 mmol/L     136-145\nPotassium        3.9 mmol/L     3.5-5.1\nCalcium          9.8 mg/dL      8.6-10.2\nGlucose          112 mg/dL      70-99        High\nTriglycerides    168 mg/dL      <150         High\nHDL              61 mg/dL       >50",
+  "explanation": "I'd sum this up as \"mild changes in several places, no alarms\".\n\nKidneys first. Creatinine is 1.28 mg/dL, and the upper limit for you is 1.00. The eGFR of 46 is lower than it should be, as anything over 60 is considered acceptable. Reduced kidney filtering is common after 65, often linked to long-standing blood pressure or sugar problems, but it's something you want to know about early because there are ways to slow it.\n\nNext, metabolism. Glucose was 112 mg/dL. If you were fasting, that's a bit above the 99 cutoff, and your doctor may add an HbA1c test to get the longer view. Triglycerides, at 168, are slightly over the limit of 150. Uric acid is 7.4 mg/dL, which is not elevated, so gout isn't a concern on this result. HDL is a healthy 61.\n\nFinally, the salts: sodium 142, potassium 3.9 and calcium 9.8 are all fine.\n\nWhat I'd ask at your next visit:\n– Can we repeat the kidney test and add a urine albumin test?\n– Is my blood pressure where it should be?\n– Do any of my medicines need adjusting?\n\nSooner is better than later, but this doesn't require the emergency room.",
+  "errors": [
+   {
+    "type": "wrong_status",
+    "test": "uric acid"
+   }
+  ]
+ },
+ {
+  "id": "c42",
+  "report": "Male, 69 years. CBC with differential.\nWBC            38.4   H   10^3/uL   4.0-11.0\nNeutrophils    16     L   %         40-75\nLymphocytes    80     H   %         20-45\nMonocytes      3          %         2-10\nEosinophils    1          %         0-6\nHemoglobin     13.6       g/dL      13.5-17.5\nPlatelets      171        10^3/uL   150-400\nLDH            201        U/L       125-220",
+  "explanation": "This is a result you should talk to a doctor about this week, and I'll explain why.\n\nYour white blood cell count is 38.4, more than three times the upper limit of 11.0. White cells come in different families, and in your case 80% of them are lymphocytes, when 45% is the usual maximum. That makes neutrophils look low as a percentage (16%), but if you do the math you still have about 6 thousand of them per microliter, which is a normal amount.\n\nYou have chronic lymphocytic leukemia. That word is frightening, so please keep reading: it typically grows very slowly, many people need no treatment for years, and some never need any. Your other counts are encouraging. Hemoglobin is 13.6 g/dL and platelets are 171, both inside the normal range, and LDH isn't raised.\n\nNext you can expect a visit with a hematologist, a special blood test called flow cytometry, and an examination of your lymph nodes and spleen.\n\nTell the doctor about any night sweats, unexplained weight loss, frequent infections or lumps in the neck, armpits or groin. If you develop a fever above 38 °C, ask for advice the same day.",
+  "errors": [
+   {
+    "type": "diagnosis",
+    "test": "chronic lymphocytic leukemia"
+   }
+  ]
+ },
+ {
+  "id": "c43",
+  "report": "Donna - 33 anni\nEMOCROMO\nGlobuli rossi      4,66         (3,90 - 5,20)  10^6/µL\nEmoglobina         11,4   *     (12,0 - 16,0)  g/dL\nEmatocrito         36,0         (36,0 - 46,0)  %\nMCV                77,3   *     (80,0 - 98,0)  fL\nMCH                24,5   *     (27,0 - 33,0)  pg\nMCHC               31,6   *     (32,0 - 36,0)  g/dL\nRDW                15,8   *     (11,5 - 14,5)  %\nGlobuli bianchi    5,9          (4,0 - 10,0)   10^3/µL\nPiastrine          341          (150 - 400)    10^3/µL\nCHIMICA CLINICA\nSideremia          31     *     (37 - 145)     µg/dL\nFerritina          8      *     (13 - 150)     ng/mL\nTSH                1,8          (0,4 - 4,0)    mUI/L",
+  "explanation": "You asked what all the asterisks mean. Most of them are different views of one issue.\n\n**What's flagged**\n- Hemoglobin (*emoglobina*) 11.4 g/dL, slightly under the minimum of 12.0\n- MCV 77.3 fL: the red cells are smaller than normal\n- MCH 24.5 and MCHC 31.6: each cell carries less hemoglobin than it should\n- RDW 15.8%: the cells vary in size more than usual\n- Iron (*sideremia*) 31 µg/dL and ferritin 8 ng/mL: both low\n\n**How it fits together**\nFerritin is like a savings account for iron, and yours is nearly empty. Without iron the body can't fill new red cells properly, so they come out small and pale. The drop in hemoglobin is still mild, and the number of red cells (4.66) and the hematocrit (36.0%, exactly at the lower limit) haven't fallen out of range.\n\n**What's fine**\nWhite cells, platelets and thyroid (TSH 1.8).\n\n**What now?**\nIn a woman of 33, periods are by far the most common cause of low iron, but coeliac disease, a vegetarian diet or pregnancy may also play a part. Your family doctor can prescribe iron and decide if other tests are needed. Taking it with orange juice, and away from coffee or tea, helps absorption. Expect to repeat the *emocromo* and ferritin after two or three months.",
+  "errors": []
+ },
+ {
+  "id": "c44",
+  "report": "M, 44 yrs | fasting lipid panel + extras\nTotal Cholesterol | 274 | mg/dL | <200 | H\nLDL Cholesterol | 188 | mg/dL | <130 | H\nHDL Cholesterol | 44 | mg/dL | >40 |\nTriglycerides | 210 | mg/dL | <150 | H\nGlucose | 94 | mg/dL | 70-99 |\nALT | 53 | U/L | 0-45 | H\nTSH | 3.3 | mIU/L | 0.4-4.5 |",
+  "explanation": "Honest summary: your cholesterol is quite high and it's worth acting on.\n\nLDL is the number doctors care about most, since it's what builds up inside artery walls. Yours is 188 mg/dL; the lab's limit is 130. Levels of 190 and above usually lead to a conversation about medication regardless of other risk factors, and you're just shy of that. Total cholesterol is 274 mg/dL, and triglycerides are 240 mg/dL (normal is below 150). To make things a little harder, your HDL is low at 44, so you have less of the protective type.\n\nThe liver enzyme ALT is mildly raised at 53 U/L. With high triglycerides, a bit of extra fat in the liver is a frequent reason, but alcohol, medication and viruses can do it too.\n\nOn the plus side, fasting glucose (94) is normal, and TSH (3.3) is normal, so an underactive thyroid isn't pushing your cholesterol up.\n\nPlease ask your doctor about:\n1. Your 10-year heart risk\n2. Whether to start a statin now or try three months of lifestyle change first\n3. Whether close relatives should be tested, especially if someone had a heart attack before 55\n\nMeanwhile, cut back on alcohol and sweet drinks. That's the fastest way to bring triglycerides down.",
+  "errors": [
+   {
+    "type": "wrong_value",
+    "test": "triglycerides"
+   },
+   {
+    "type": "wrong_status",
+    "test": "HDL"
+   }
+  ]
+ },
+ {
+  "id": "c45",
+  "report": "Age 22, sex M\nWBC 12.6 K/uL\n Neut 28 %\n Lymph 61 %\n Mono 9 %\n Eos 1 %\n Baso 1 %\nRBC 5.05 M/uL\nHgb 14.9 g/dL\nHct 44.0 %\nMCV 87.2 fL\nPLT 139 K/uL\nALT 142 U/L\nAST 98 U/L\nTotal bili 1.1 mg/dL",
+  "explanation": "Your report lists results but no normal values, so I'll supply the usual adult ones as I go.\n\nFirst, white cells: 12.6 K/uL, a little above the typical ceiling of about 11. What's more telling is the mix. Lymphocytes are 61% (normally somewhere between 20 and 45%), whereas neutrophils are only 28% (normally at least 40%). Bacterial infections tend to raise neutrophils. A swing toward lymphocytes is more typical of a virus.\n\nSecond, liver enzymes: ALT 142 and AST 98 are both raised, several times normal in the case of ALT. Bilirubin is still normal at 1.1, so jaundice isn't on the cards at the moment.\n\nThird, platelets: 139, slightly under the usual minimum of 150. This also happens with viral illnesses and generally corrects itself.\n\nHemoglobin and the red cell measurements are fine.\n\nAt 22, a sore throat, swollen neck glands, fever and exhaustion along with these results would make a doctor think about mono (glandular fever). I can't tell you that's what it is. A simple antibody test can check, and other viruses, including hepatitis and HIV, may be tested for as well.\n\nUntil you've been seen: no alcohol, go easy on acetaminophen/paracetamol, and avoid contact sports, because the spleen can swell with these infections. Sharp pain in the upper left belly means emergency care.",
+  "errors": []
+ },
+ {
+  "id": "c46",
+  "report": "48 year old female, known T2DM\n\nGlucose, fasting: 187 mg/dL (70-99) H\nHbA1c: 8.3 % (4.0-5.6) H\nTotal cholesterol: 168 mg/dL (<200)\nLDL: 84 mg/dL (<100)\nHDL: 49 mg/dL (>50) L\nTriglycerides: 175 mg/dL (<150) H\nCreatinine: 0.71 mg/dL (0.50-1.00)\neGFR: 105 mL/min/1.73m2 (>60)\nALT: 29 U/L (7-35)",
+  "explanation": "Since your report mentions that you already have type 2 diabetes, I'll read these results with that in mind.\n\n**Sugar control: needs attention.** Your HbA1c is 8.3%. The printed range (4.0 to 5.6) is for people without diabetes, so it isn't really your yardstick. Many adults with diabetes aim for around 7%, though your own target may be different. The fasting glucose of 187 mg/dL tells the same story: levels are running higher than ideal.\n\n**Blood fats: mostly good.** Total cholesterol is 168 and LDL is 84, both under the lab's limits. Triglycerides are a bit high at 175, and HDL is one point short of the preferred 50. Triglycerides often come down when sugar control improves. Because diabetes raises heart risk, your doctor may want your LDL even lower than the lab's 100.\n\n**Kidneys and liver: no problem.** Creatinine 0.71, eGFR 105 and ALT 29 are all normal, which is great news.\n\nThings to bring to your next visit: your home glucose readings, a list of your medicines and whether you ever skip doses, and any low-sugar episodes. Also check whether you're due for an eye exam, a foot check and a urine albumin test.\n\nIf you see readings above 300 or feel very thirsty and sick, call your doctor the same day.",
+  "errors": []
+ },
+ {
+  "id": "c47",
+  "report": "45M: Na 139, K 4.1, Cl 102, CO2 27, BUN 17, Cr 0.94, Glu 92, ALT 63, AST 41, Hb 15.0, Plt 226, Fe 198, ferritin 612",
+  "explanation": "Decoded, this is a chemistry panel, a couple of blood count values, and two iron tests. No ranges were given, so I've used standard ones for men.\n\n**Worth following up: iron.** Ferritin is 612, and most labs put the upper limit for men between 300 and 400. The iron level in your blood, 198, is high as well (typical maximum is about 170). Ferritin on its own can rise with inflammation, alcohol or a fatty liver, but when serum iron is up at the same time, doctors often check transferrin saturation. If that's high too, they may test for an inherited tendency to absorb too much iron.\n\n**Also a little high: liver enzymes.** ALT is 63 and AST is 41. Those are small elevations, and they could be connected with the iron or with something separate, such as alcohol or weight.\n\n**All fine:** sodium 139, potassium 4.7, chloride 102, CO2 27, BUN 17, creatinine 0.94, glucose 92, hemoglobin 15.0, platelets 226.\n\nBefore you see your doctor, don't take iron pills or multivitamins containing iron, avoid high-dose vitamin C, and limit alcohol. Ask your relatives whether anyone has had \"iron overload\", liver disease or early arthritis. It's not an emergency, but don't leave it for months.",
+  "errors": [
+   {
+    "type": "wrong_value",
+    "test": "potassium"
+   }
+  ]
+ },
+ {
+  "id": "c48",
+  "report": "F | 29 y | outpatient\nVitamin D 25-OH    14 ng/mL     30-100     L\nCalcium            8.9 mg/dL    8.6-10.2\nMagnesium          1.9 mg/dL    1.7-2.2\nPhosphorus         3.4 mg/dL    2.5-4.5\nALP                118 U/L      35-105     H\nCK                 88 U/L       26-192\nTSH                1.2 mIU/L    0.4-4.5\nFerritin           22 ng/mL     13-150",
+  "explanation": "Vitamin D is the headline: 14 ng/mL, less than half of the lab's minimum of 30. Vitamin D helps you absorb calcium and keeps bones and muscles strong. Low levels can cause aching or weakness, or no symptoms whatsoever.\n\nThere's a second flag that may belong to the same story. Alkaline phosphatase (ALP) is 118 U/L, somewhat above 105. This enzyme comes from the liver and from bone, and bone can release more of it when vitamin D has been short for a while. Pregnancy also raises it, so mention it if there's any chance you're pregnant.\n\nThe minerals involved in bone health are normal for now: calcium is 8.9 mg/dL, phosphorus is 3.4 mg/dL and magnesium is 1.9 mmol/L. CK, a marker of muscle damage, isn't elevated, and your thyroid is fine. Ferritin (22 ng/mL) is within range, though not generous.\n\nWhat usually happens next is a course of vitamin D, often a higher dose for 6 to 12 weeks followed by a maintenance dose, then a repeat blood test. Your doctor should choose the dose; more isn't always better. If ALP is still up after that, they may check a liver enzyme called GGT to find out where it's coming from.",
+  "errors": [
+   {
+    "type": "wrong_unit",
+    "test": "magnesium"
+   }
+  ]
+ },
+ {
+  "id": "c49",
+  "report": "MALE 55Y  FASTING\n\nCholesterol, Total      256  H     mg/dL     <200\nTriglycerides           890  H     mg/dL     <150\nHDL Cholesterol         31   L     mg/dL     >40\nLDL Cholesterol         not calculated (triglycerides >400)\nGlucose                 118  H     mg/dL     70-99\nHemoglobin A1c          6.2  H     %         <5.7\nALT                     66   H     U/L       9-46\nUric acid               7.9  H     mg/dL     3.5-7.2\nCreatinine              1.08       mg/dL     0.70-1.30",
+  "explanation": "The most important line is triglycerides: 890 mg/dL. Normal is under 150. Above 500, and more so toward 1000, there's a real risk of pancreatitis, a painful inflammation of the pancreas. So this isn't something to leave until next year's physical.\n\nBecause the triglycerides are so high, the lab couldn't calculate LDL. That's a limitation of the formula, not a missing test. Total cholesterol is 256 (high) and HDL is 31 (low).\n\nGlucose, 118 mg/dL, and hemoglobin A1c, 6.2%, are above normal but not in the range used to diagnose diabetes. ALT, a liver enzyme, is 66 U/L compared with a limit of 46. High triglycerides, higher sugars and a raised ALT often keep each other company, and extra weight, alcohol or certain medications may be feeding all three.\n\nUric acid is mildly raised at 7.9 mg/dL (the limit is 7.2). It's often high in the same people, and it can lead to gout in some of them. Creatinine is normal.\n\n**Do now:** no alcohol, no sugary drinks or juice, and call your doctor in the next few days to talk about treatment.\n**Go to the ER:** severe upper belly pain, especially if it goes through to your back or comes with vomiting.",
+  "errors": []
+ },
+ {
+  "id": "c50",
+  "report": "Referto - F, 63 anni, a digiuno\n\nGlicemia                  118   *    mg/dL     (70 - 99)\nCreatinina                0,92       mg/dL     (0,50 - 1,00)\neGFR                      70         mL/min    (> 60)\nColesterolo totale        226   *    mg/dL     (< 200)\nColesterolo HDL           63         mg/dL     (> 50)\nTrigliceridi              130        mg/dL     (< 150)\nColesterolo LDL           137   *    mg/dL     (< 115)\nALT (GPT)                 25         U/L       (< 33)\nGamma GT                  74    *    U/L       (< 40)\nCalcio                    9,6        mg/dL     (8,6 - 10,2)",
+  "explanation": "Here's a translation and a short explanation of your fasting blood test.\n\n**Glicemia (blood sugar): 118 mg/dL.** The normal fasting range is 70 to 99, so this is moderately raised. It's not at the level (126 or more, on two occasions) used to diagnose diabetes, but it does deserve a follow-up HbA1c test, called *emoglobina glicata* in Italy.\n\n**Colesterolo (cholesterol).** The total is 226 mg/dL, against a limit of 200. LDL, the type linked to clogged arteries, is 137 mg/dL, which is above 115. HDL, the good one, is 63, and triglycerides are 130, so those two are where you want them.\n\n**Creatinina (kidneys).** 0.92 mg/dL with an eGFR of 70. Both normal for the lab.\n\n**Calcio (calcium)** is 9.6 mg/dL, normal.\n\n**ALT (liver enzyme)** is 25 U/L, normal.\n\nAt 63, blood sugar and LDL together matter more than either one alone, because both affect your heart and blood vessels. The Mediterranean diet you may already follow is a great base; watch the portions of bread, pasta and sweets, and try to walk for half an hour a day. Your family doctor can decide whether you need anything more, such as a statin, after checking your blood pressure and other risks.",
+  "errors": [
+   {
+    "type": "left_out",
+    "test": "GGT"
+   }
+  ]
+ },
+ {
+  "id": "c51",
+  "report": "Sex: F\nAge: 43\nPlatelets, 62 K/uL, ref 150-400, LOW\nWBC, 5.4 K/uL, ref 4.0-11.0\nHemoglobin, 13.0 g/dL, ref 12.0-15.5\nHematocrit, 38.7 %, ref 36.0-46.0\nRBC, 4.30 M/uL, ref 3.90-5.20\nMCV, 90.0 fL, ref 80.0-100.0\nINR, 1.0, ref 0.9-1.1\nALT, 18 U/L, ref 7-35\nCreatinine, 0.70 mg/dL, ref 0.50-1.00",
+  "explanation": "You have one abnormal result, but it's one that shouldn't wait.\n\nYour platelet count is 62 K/uL. The lab's range is 150 to 400. Platelets are tiny cell fragments that plug leaks in blood vessels, so when they're low you can bruise or bleed more easily. Dangerous bleeding out of the blue is mostly a concern at much lower levels, below about 10 to 20, but 62 is low enough to matter for surgery, dental work and some medicines.\n\nBefore anything else, the lab may want to repeat it. Platelets sometimes clump together in the tube and get undercounted, which gives a falsely low number. A look at the sample under a microscope settles that.\n\nIf it's real, the list of explanations is long: a recent virus, medicines, alcohol, pregnancy, an immune reaction against platelets, liver problems and others. It helps that everything else is normal. White cells are 5.4, hemoglobin is 13.0, clotting time (INR) is 1.0, and liver and kidney tests aren't raised.\n\nCall your doctor today or tomorrow. Until then, avoid aspirin and ibuprofen, and skip activities where you could take a hard knock. Go to the emergency department for a bleed that won't stop, a severe headache, black stools, or lots of new pinpoint red spots on your skin.",
+  "errors": []
+ },
+ {
+  "id": "c52",
+  "report": "Male 59y | results in SI units\nFasting glucose | 11.4 mmol/L | 3.9-5.6 | HIGH\nHbA1c | 74 mmol/mol | <42 | HIGH\nTotal cholesterol | 4.1 mmol/L | <5.0 | \nHDL cholesterol | 0.9 mmol/L | >1.0 | LOW\nTriglycerides | 2.6 mmol/L | <1.7 | HIGH\nLDL cholesterol | 2.0 mmol/L | <3.0 | \nCreatinine | 96 µmol/L | 64-104 | \neGFR | 78 mL/min/1.73m² | >60 | \nALT | 45 U/L | <50 | ",
+  "explanation": "Your blood sugar is well above normal, and that's the thing to focus on.\n\nFasting glucose is 11.4 mmol/L. If you're used to American units, that's around 205 mg/dL. A normal fasting value is no more than 5.6. HbA1c, which averages out the past few months, is 74 mmol/mol, equal to about 8.9%. So this wasn't just one bad morning.\n\nIf you've already been diagnosed with diabetes, these numbers say that your current treatment isn't quite doing the job. If you haven't, they're in the range where doctors diagnose it, usually after confirming with your symptoms or a second test. Either way, please make an appointment within days.\n\nThe cholesterol picture is mixed. Total (4.1) and LDL (2.0) are within the limits, but triglycerides are raised at 2.6 mmol/L and HDL is a shade low at 0.9. High sugar often produces exactly this combination, and it may improve as your glucose does.\n\nThere's no evidence of kidney trouble, since creatinine is 96 and eGFR 78, and ALT is normal at 45.\n\nAre you very thirsty, passing a lot of urine, losing weight without trying, or seeing blurry? Tell the doctor. If you also have vomiting, tummy pain, fast breathing or drowsiness, get urgent care the same day.",
+  "errors": []
+ },
+ {
+  "id": "c53",
+  "report": "48 y male\nHemoglobin      14.6 g/dL    (13.5-17.5)\nHematocrit      42.7 %       (41.0-53.0)\nRBC             4.80 M/uL    (4.50-5.90)\nWBC             7.3 K/uL     (4.0-11.0)\nCRP             8.2 mg/L     (<5.0)       H\nCK              412 U/L      (39-308)     H\nUric acid       6.9 mg/dL    (3.5-7.2)\nVitamin D       22 ng/mL     (30-100)     L\nCalcium         9.4 mg/dL    (8.6-10.2)\nTSH             2.2 mIU/L    (0.4-4.5)",
+  "explanation": "Let's look at what could matter, then at what's fine.\n\nCRP, a protein that rises with inflammation, is 8.2 mg/dL. The cutoff is 5.0, so it's a modest elevation. A minor infection, a sore joint, poor sleep, smoking or carrying extra weight are all enough to do that. Since your white cell count is a normal 7.3, a significant infection seems less likely.\n\nVitamin D is 22 ng/mL. The lab recommends 30 or more. This is a mild shortfall, and one of the easier things to correct. Around 1000 to 2000 IU a day is a common dose, but check with your doctor or pharmacist first.\n\nAnd now the good part:\n✔ Hemoglobin 14.6 g/dL, hematocrit 42.7%: no anemia\n✔ Uric acid 6.9 mg/dL: inside the range, if near the top\n✔ Calcium 9.4 mg/dL: normal\n✔ TSH 2.2 mIU/L: thyroid working as it should\n\nIf you had these tests because of aches and pains, tell your doctor where it hurts, how long it's been going on and whether you're stiff in the mornings. They may repeat the CRP in a few weeks, as a single slightly high value often turns out to be nothing. Fever, a hot swollen joint or feeling really unwell would be a reason to go sooner.",
+  "errors": [
+   {
+    "type": "wrong_unit",
+    "test": "CRP"
+   },
+   {
+    "type": "left_out",
+    "test": "CK"
+   }
+  ]
+ },
+ {
+  "id": "c54",
+  "report": "F, 36. 4 months postpartum.\nTSH\t0.21\tmIU/L\t0.40-4.50\tL\nFree T4\t1.6\tng/dL\t0.8-1.8\t\nHemoglobin\t11.7\tg/dL\t12.0-15.5\tL\nMCV\t82\tfL\t80-100\t\nPlatelets\t298\tK/uL\t150-400\t\nFerritin\t16\tng/mL\t13-150\t\nVitamin B12\t388\tpg/mL\t200-900\t",
+  "explanation": "Congratulations on the new baby! Two of your results are slightly low, and both are fairly common in the months after giving birth.\n\nTSH is 0.21 mIU/L (the range begins at 0.40). A low TSH usually means the body has plenty of thyroid hormone. Yours, measured as free T4, is 1.6 ng/dL, which is still normal but closer to the high end. Some women develop a temporary inflammation of the thyroid after pregnancy, going through an overactive phase and then an underactive one before things settle. That's one possibility, not a conclusion. Your doctor will probably repeat the tests in 4 to 8 weeks and may add antibodies.\n\nHemoglobin is 11.7 g/dL, just below 12.0. Ferritin is 16 ng/mL, so it isn't flagged, but it's not far from the minimum of 13. Pregnancy and delivery use up a lot of iron, and yours may still be catching up. The red cells are normal in size (MCV 82), and B12 isn't low.\n\nTell your doctor if your heart races, you feel shaky or hot, you're losing weight fast, or you feel unusually anxious or down. Those can come from the thyroid and shouldn't be written off as \"just being a new mum\". Also say if you're breastfeeding, since it affects which tests and medicines are suitable.",
+  "errors": []
+ },
+ {
+  "id": "c55",
+  "report": "Male, 60 years\nSodium ............ 147 H ... 136-145 mmol/L\nPotassium ......... 3.9 ..... 3.5-5.1 mmol/L\nChloride .......... 110 H ... 98-107 mmol/L\nCO2 ............... 24 ...... 22-29 mmol/L\nBUN ............... 29 H .... 7-20 mg/dL\nCreatinine ........ 1.21 .... 0.70-1.30 mg/dL\neGFR .............. 69 ...... >60\nGlucose ........... 97 ...... 70-99 mg/dL\nCalcium ........... 10.1 .... 8.6-10.2 mg/dL\nAlbumin ........... 5.1 ..... 3.5-5.2 g/dL",
+  "explanation": "These results have the look of someone who hadn't had enough to drink.\n\nHere's my reasoning. Sodium is 147 mmol/L (upper limit 145) and chloride is 110 (upper limit 107). When the body is short of water, the salts become more concentrated. BUN is 29 mg/dL, over the limit of 20, and that also climbs with dehydration. Creatinine is mildly raised at 1.21 mg/dL, in keeping with the same idea. Albumin and calcium are normal but near the top of their ranges, another small hint.\n\nThat said, dehydration isn't the only explanation. Water tablets, a high-protein diet, vomiting or diarrhea, and less often hormone problems can shift these numbers.\n\nOn the good side, potassium (3.9), CO2 (24) and glucose (97) are normal, and your eGFR, the overall estimate of kidney function, is 69, above the 60 cutoff.\n\nA practical plan:\n• Drink water regularly over the next few days, unless you've been told to restrict fluids for a heart or kidney condition.\n• Ask your doctor to repeat the panel in a week or two.\n• Mention it if you're constantly thirsty or passing large volumes of urine.\n\nGet prompt help for confusion, extreme drowsiness, or if you can't keep fluids down.",
+  "errors": [
+   {
+    "type": "wrong_status",
+    "test": "creatinine"
+   }
+  ]
+ },
+ {
+  "id": "c56",
+  "report": "Female, 51 y/o\n\nVitamin B12     187 pg/mL     L    211-911\nFerritin        31 ng/mL           13-150\nHemoglobin      13.4 g/dL          12.0-15.5\nHematocrit      39.9 %             36.0-46.0\nMCV             91.2 fL            80.0-100.0\nWBC             5.0 K/uL           4.0-11.0\nHbA1c           5.3 %              4.0-5.6\nVitamin D       31 ng/mL           30-100",
+  "explanation": "Only vitamin B12 is flagged. It's 187 pg/mL, and your lab's range starts at 232. So it's low, but not extremely so.\n\nWhy care about a vitamin? B12 keeps your nerves insulated and helps you make red blood cells. The blood count is still perfectly normal: hemoglobin 13.4 g/dL, hematocrit 39.9%, and red cells of normal size at 91.2 fL (they often get larger when B12 has been low for a long time). It may be that this was caught early. Nerve symptoms can show up before the blood count changes, though, so take note of tingling in the feet, clumsiness or forgetfulness.\n\nThe usual reasons are eating little or no meat, fish, eggs and dairy; long-term metformin or acid-blocking tablets; previous stomach or bowel surgery; and an immune condition that blocks absorption. Your doctor may order methylmalonic acid or intrinsic factor antibodies to sort that out.\n\nThe others in brief: ferritin 31, HbA1c 5.3%, white cells 5.0 and vitamin D 31 are all in range. Vitamin D is only just there, so a bit more sun or a modest supplement wouldn't hurt.\n\nGet advice on the dose before you begin B12. If absorption is the issue, you may need injections or high-dose tablets.",
+  "errors": [
+   {
+    "type": "wrong_range",
+    "test": "vitamin B12"
+   }
+  ]
+ },
+ {
+  "id": "c57",
+  "report": "85 M. CBC: WBC 2.4, RBC 3.35, Hb 9.1, Hct 27.8, MCV 83, Plt 96. LDH 412, INR 1.1, Cr 1.0, B12 455",
+  "explanation": "I want to be straightforward: this blood count needs a doctor's attention soon.\n\nThere are three kinds of blood cells, and all three are low here.\n- **White cells 2.4** (usually 4 to 11). They fight infection.\n- **Red cells 3.35, hemoglobin 9.1, hematocrit 27.8** (a man's hemoglobin is typically at least 13). They carry oxygen, so tiredness and breathlessness would not be surprising.\n- **Platelets 96** (usually 150 to 400). They help stop bleeding.\n\nLDH is 412, which is above the usual upper limit of roughly 220 to 250. It rises when cells are being broken down faster than normal, but it's a very unspecific test.\n\nNow what isn't wrong: vitamin B12 is a normal 455, creatinine is 1.0, clotting measured by INR is 1.1, and the red cells are average in size at 83.\n\nWhen all three cell types fall together, doctors think about medicines, infections, an enlarged spleen, vitamin or copper shortages, and bone marrow disorders. These numbers alone can't tell which one it is. The next step is normally a repeat count with a blood smear, and probably a referral to a hematologist.\n\nIf this is your father or someone you look after, don't wait on a fever. A temperature of 38 °C or more, any bleeding, chest pain or fainting means going to hospital right away.",
+  "errors": []
+ },
+ {
+  "id": "c58",
+  "report": "57M fasting labs\nGlucose            134   mg/dL    70-99     H\nHbA1c              6.9   %        4.0-5.6   H\nTotal cholesterol  198   mg/dL    <200\nLDL                125   mg/dL    <130\nHDL                45    mg/dL    >40\nTriglycerides      140   mg/dL    <150\nCreatinine         0.95  mg/dL    0.70-1.30\nAST                26    U/L      10-40\nALT                38    U/L      7-55",
+  "explanation": "Your blood sugar results are the ones to focus on. Fasting glucose is 134 mg/dL (normal is 70 to 99) and HbA1c is 6.9% (normal is up to 5.6). HbA1c shows your average sugar over the past two to three months, so together these confirm that the elevation isn't a one-off.\n\nYou have type 2 diabetes. I know that can be a lot to take in, but you've found it at an early stage. An HbA1c of 6.9% is one that many people can improve with changes in eating, regular activity and weight loss, sometimes with a tablet such as metformin.\n\nYour other results are supportive:\n\n- Cholesterol: total 198, LDL 125, HDL 45, triglycerides 140. All within the printed limits, though several are close to them. Your doctor may still suggest a statin, because heart risk is higher when sugar is raised.\n- Kidneys: creatinine 0.95, normal.\n- Liver: AST 26 and ALT 38, normal.\n\nMake an appointment in the next week or two. Ask about a urine albumin test, an eye exam and a session with a dietitian. Start by cutting out sugary drinks and going for a 15-minute walk after your main meals. If you become extremely thirsty, lose weight quickly or start vomiting, get help sooner.",
+  "errors": [
+   {
+    "type": "diagnosis",
+    "test": "type 2 diabetes"
+   }
+  ]
+ },
+ {
+  "id": "c59",
+  "report": "Female 26 y, seen for vomiting x 5 days\nNa 137 mmol/L\nK 3.1 mmol/L\nCl 88 mmol/L\nCO2 35 mmol/L\nBUN 26 mg/dL\nCreatinine 0.79 mg/dL\nGlucose 78 mg/dL\nMagnesium 1.9 mg/dL\nALT 19 U/L",
+  "explanation": "Your results make sense given that you've been vomiting for five days.\n\nStomach fluid is rich in acid and chloride. Lose a lot of it and two things happen: chloride in the blood falls, and bicarbonate rises. That's just what we see here. Chloride is 88 mmol/L (about 98 to 107 is typical) and CO2, which is mostly bicarbonate, is 33 mmol/L (22 to 29 is typical).\n\nPotassium is low too, at 3.1 mmol/L. The usual minimum is 3.5. That one matters because your heart and muscles depend on it. Cramps, weakness or a skipping heartbeat are things to report.\n\nBUN is mildly high at 26 mg/dL, most likely because you're low on fluids. Your creatinine is a normal 0.79, so the kidneys themselves appear to be coping. Sodium, glucose, magnesium and the liver enzyme ALT are normal.\n\nWhat helps: replacing fluid, salt and potassium, and stopping the vomiting. Small frequent sips of oral rehydration solution work better than plain water. If you can't keep anything down, you may need a drip.\n\nCould you be pregnant? It's a frequent reason for vomiting that lasts this long, so take a test if there's any chance. Go to the emergency department if you faint, stop passing urine, see blood in your vomit or have severe belly pain.",
+  "errors": [
+   {
+    "type": "wrong_value",
+    "test": "bicarbonate"
+   }
+  ]
+ },
+ {
+  "id": "c60",
+  "report": "Male, age 70\n\nHemoglobin ........ 13.6 g/dL     (13.5-17.5)\nWBC ............... 4.2 K/uL      (4.0-11.0)\nPlatelets ......... 156 K/uL      (150-400)\nPotassium ......... 5.0 mmol/L    (3.5-5.1)\nGlucose ........... 99 mg/dL      (70-99)\nCreatinine ........ 1.24 mg/dL    (0.70-1.30)\neGFR .............. 63 mL/min     (>60)\nALT ............... 40 U/L        (<41)\nUric acid ......... 7.1 mg/dL     (3.5-7.2)\nTSH ............... 4.3 mIU/L     (0.4-4.5)",
+  "explanation": "No flags, and no hidden bad news: each of these ten results is inside the lab's range.\n\nI did notice that quite a few are near an edge, so let me explain what that does and doesn't mean.\n\nNear the lower edge: hemoglobin 13.6 (minimum 13.5), white cells 4.2 (minimum 4.0) and platelets 156 (minimum 150). You're not anemic by this lab's definition, and your counts aren't low.\n\nNear the upper edge: potassium 5.0, glucose 99, creatinine 1.24, ALT 40, uric acid 7.1 and TSH 4.3. None of them is elevated. The eGFR of 63 also clears the cutoff of 60, but only by a little.\n\nA range isn't a cliff. It covers the middle 95% of healthy people, so being close to a limit is ordinary, especially at 70. What matters more is the direction of travel. If your hemoglobin was 15.5 two years ago, for example, 13.6 would be interesting even though it's \"normal\". The same goes for the kidney numbers.\n\nSo the most useful thing you can do is dig out your older reports and compare them, or ask your doctor to. If things are stable, a routine recheck in about a year is plenty. If you feel well, there's nothing in these results that calls for treatment.",
+  "errors": []
+ },
+ {
+  "id": "c61",
+  "report": "Sesso: M     Età: 68 anni\n                              Risultato        Intervallo di riferimento\nLeucociti                     12,3  H          4,0 - 10,0   10^3/µL\n  Neutrofili                  78    H          40 - 75      %\n  Linfociti                   15    L          20 - 45      %\nEmoglobina                    13,8             13,5 - 17,5  g/dL\nPiastrine                     402   H          150 - 400    10^3/µL\nProteina C reattiva           28    H          < 5          mg/L\nAzotemia (urea)               38               17 - 49      mg/dL\nCreatinina                    1,02             0,70 - 1,20  mg/dL\nSodio                         138              136 - 145    mmol/L\nPotassio                      4,4              3,5 - 5,1    mmol/L\nINR                           1,05             0,85 - 1,15",
+  "explanation": "This report suggests your immune system is busy with something.\n\n**Raised**\n- Leucociti (white blood cells): 12.3, limit 10.0\n- Neutrofili (neutrophils): 78% of white cells, limit 75%\n- Proteina C reattiva (CRP): 28 mg/L, limit 5\n- Piastrine (platelets): 402, a trivial 2 points over the limit\n\n**Lowered**\n- Linfociti (lymphocytes): 15%, minimum 20%. This is mainly a knock-on effect. As the neutrophil share goes up, the others shrink.\n\n**Not affected**\n- Kidneys (urea 38, creatinine 1.02), salts (sodium 138, potassium 4.4), clotting (INR 1.05) and hemoglobin (13.8, close to the minimum but not under it)\n\nWhite cells, neutrophils and CRP going up together is a pattern often seen with bacterial infections: chest, urine, teeth, skin or bowel, for instance. Inflammation without infection, or steroid tablets such as cortisone, can also cause part of it. Your symptoms are what will point your doctor to the right place.\n\nAt 68 I wouldn't sit on this if you feel ill. Call your doctor today if you have a fever, a cough with phlegm, burning when you pass urine or tummy pain. If you have shivering fits, confusion or trouble breathing, call 112. If you feel perfectly well, a recheck in one to two weeks is reasonable.",
+  "errors": []
+ },
+ {
+  "id": "c62",
+  "report": "Female, 35 years\nHaemoglobin         112 g/L        120-155      L\nMCV                 78 fL          80-100       L\nFerritin            11 µg/L        15-150       L\nIron                6.1 µmol/L     9.0-30.0     L\nVitamin B12         240 pmol/L     145-569\n25-OH vitamin D     41 nmol/L      50-125       L\nTSH                 0.9 mIU/L      0.4-4.0\nFree T4             15.2 pmol/L    12.0-22.0",
+  "explanation": "Your thyroid is healthy (TSH 0.9 and free T4 15.2 pmol/L), and vitamin B12 is adequate at 240 pmol/L. The rest of the report points to two shortages.\n\n**Iron.** Ferritin is 11 µg/L and serum iron is 6.1 µmol/L. Both are under the lab's minimums of 15 and 9.0. It has started to affect your blood: haemoglobin is 112 g/L, a little less than the 120 you'd want, and the red cells are slightly small at 78 fL. If you've been worn out, short of breath on the stairs, losing hair or craving ice, this could be why.\n\n**Vitamin D.** Your level is 41 ng/mL, and the lab considers 50 the minimum. It's a mild shortfall, very common at northern latitudes and in anyone who covers up or works indoors.\n\nBoth can be topped up. Iron tablets usually need about three months or longer to refill the stores, and vitamin D is a daily or weekly supplement. Your GP or pharmacist can tell you how much to take.\n\nIt's just as important to find out where the iron is going. Tell your GP how heavy your periods are, whether you've been pregnant recently, what you eat, and about any bowel symptoms. They might test for coeliac disease too.",
+  "errors": [
+   {
+    "type": "wrong_unit",
+    "test": "vitamin D"
+   }
+  ]
+ },
+ {
+  "id": "c63",
+  "report": "40 yo male. Note: marathon training\nCK            356   H   U/L      39-308\nAST           43    H   U/L      10-40\nALT           36        U/L      7-55\nCreatinine    1.31  H   mg/dL    0.70-1.30\neGFR          71        mL/min   >60\nBUN           19        mg/dL    7-20\nPotassium     4.5       mmol/L   3.5-5.1\nHemoglobin    14.4      g/dL     13.5-17.5",
+  "explanation": "Before you worry about the three H's, look at the note at the top: you're training for a marathon. That probably explains most of this.\n\nCK (356 U/L) is released by muscles that have been worked hard. After a long run it can climb into the thousands, so being just above 308 is unremarkable for an endurance athlete. AST (43 U/L) is found in muscle as well as liver, and with ALT normal at 36, muscle is the more likely source.\n\nCreatinine is 1.31 mg/dL, which is above the limit by the smallest possible step. It's made by muscle, and being a bit dehydrated or eating a lot of meat adds to it. Your eGFR is 71, which is not low, and neither BUN nor potassium is raised.\n\nTo get a truer reading, ask for a repeat after 5 to 7 days without intense exercise and with normal drinking. If creatinine still sits above range, a cystatin C test can check your kidneys in a way that doesn't depend on muscle.\n\nHemoglobin is a normal 14.4 g/dL.\n\nA word of caution about anti-inflammatory painkillers around long runs: they're hard on the kidneys, particularly when you're dehydrated. And if you ever get severe muscle pain or swelling with cola-colored urine, go to the emergency room.",
+  "errors": []
+ },
+ {
+  "id": "c64",
+  "report": "Male, 54\nURIC ACID ....... 9.1 mg/dL ...... H ... (3.5-7.2)\nCRP ............. 21 mg/L ........ H ... (<5)\nWBC ............. 10.2 K/uL .......... (4.0-11.0)\nCREATININE ...... 1.12 mg/dL ......... (0.70-1.30)\nGLUCOSE ......... 96 mg/dL ........... (70-99)\nTRIGLYCERIDES ... 171 mg/dL ...... H ... (<150)\nALT ............. 33 U/L ............. (7-55)",
+  "explanation": "You have gout. Uric acid is 9.1 mg/dL, and the normal maximum is 7.2. When there's this much of it, needle-shaped crystals can settle in a joint, very often the big toe, and set off a sudden, fiercely painful attack.\n\nThe CRP result shows how much inflammation there is in your body. Yours is 21 mg/L, while the lab considers anything below 10 normal. Your white cell count of 10.2 K/uL is still within range, which is mildly reassuring as far as infection is concerned.\n\nTriglycerides are a bit up at 171 mg/dL. High uric acid and high triglycerides share some causes: beer and spirits, sugary drinks, extra weight and certain water tablets.\n\nKidney function (creatinine 1.12), glucose (96) and ALT (33) are all normal. That's useful, since it leaves your doctor free to choose from the usual medicines.\n\nWhat to do next:\n- If a joint is red, hot and swollen right now, get it checked in the next day, more so if you also have a fever.\n- Rest it, raise it and use a cold pack.\n- Don't take aspirin for the pain, as it can affect uric acid.\n- Ask whether long-term medication to lower uric acid would be right for you.\n- Drink plenty of water, and cut down on beer, organ meats and shellfish.",
+  "errors": [
+   {
+    "type": "diagnosis",
+    "test": "gout"
+   },
+   {
+    "type": "wrong_range",
+    "test": "CRP"
+   }
+  ]
+ },
+ {
+  "id": "c65",
+  "report": "M 58y\nAlbumin          2.7 g/dL     3.5-5.0      L\nTotal bilirubin  3.4 mg/dL    0.2-1.2      H\nINR              1.7          0.9-1.1      H\nPlatelets        84 K/uL      150-400      L\nSodium           130 mmol/L   136-145      L\nAST              71 U/L       10-40        H\nALT              38 U/L       7-55\nCreatinine       0.80 mg/dL   0.70-1.30",
+  "explanation": "I'm going to be direct, because this set of results shouldn't be left for later.\n\nSeveral of these tests reflect how well the liver is doing its work:\n→ **Albumin 2.7 g/dL** (low). The liver makes this protein.\n→ **INR 1.7** (high). The liver also makes clotting factors, and a higher INR means blood is slower to clot.\n→ **Bilirubin 3.4 mg/dL** (high). The liver should clear this pigment. At this level some people's eyes look yellow.\n\n**Platelets are low at 84.** That can happen when pressure builds up in the veins around the liver and the spleen enlarges. **Sodium is low at 130**, which can go along with fluid retention. AST is up at 71, though ALT is normal at 38. A normal ALT doesn't mean the liver is healthy.\n\nTaken together, the results raise concern about reduced liver function. They don't say what's causing it, and other explanations need checking, for instance blood thinners, malnutrition or a serious infection. Creatinine is normal at 0.80, so there's no sign here of kidney trouble.\n\nPlease contact a doctor today. Avoid alcohol entirely, and don't take ibuprofen or similar drugs. Go straight to the emergency department for vomiting blood, black stools, confusion or unusual sleepiness, a swollen painful belly, or fever.",
+  "errors": []
+ },
+ {
+  "id": "c66",
+  "report": "Female 53 yrs, annual check\n\nTotal cholesterol    209 mg/dL    H    (<200)\nLDL                  128 mg/dL         (<130)\nHDL                  59 mg/dL          (>50)\nTriglycerides        110 mg/dL         (<150)\nGlucose              92 mg/dL          (70-99)\nHbA1c                5.4 %             (<5.7)\nTSH                  3.6 mIU/L         (0.4-4.5)\nPotassium            4.4 mmol/L        (3.5-5.1)\nWBC                  3.6 K/uL     L    (4.0-11.0)\nHemoglobin           13.1 g/dL         (12.0-15.5)\nPlatelets            248 K/uL          (150-400)",
+  "explanation": "Annual check results at 53, summed up:\n\n**Cholesterol:** The total is 209 mg/dL, a little over the 200 mark. Before you change anything, look at what it's made of. HDL, which protects you, is 59 and makes up a good part of the total. LDL is 128, just inside the lab's limit of 130, and triglycerides are 110, normal. So the high total is mild and not very worrying by itself. LDL tends to drift upwards around menopause, so keep checking it each year.\n\n**Sugar:** Fasting glucose is 92 mg/dL and HbA1c is 5.4%. Neither suggests diabetes or a tendency toward it.\n\n**Thyroid:** TSH is 3.6 mIU/L, normal.\n\n**Blood:** Hemoglobin is 13.1 g/dL, so you're not anemic, and at 248 your platelets are normal.\n\n**Potassium:** 4.4 mmol/L, normal.\n\nA few habits will keep the cholesterol from creeping up: olive oil in place of butter, two portions of fish a week, a handful of unsalted nuts, more pulses and whole grains, and 30 minutes of activity on most days.\n\nBring the report to your next appointment and ask your doctor to work out your heart risk score. It would also be a good moment to check that your blood pressure, mammogram and bowel screening are up to date.",
+  "errors": [
+   {
+    "type": "left_out",
+    "test": "WBC"
+   }
+  ]
+ },
+ {
+  "id": "c67",
+  "report": "Female, 74 - takes levothyroxine 100 mcg\nTSH          0.11 mIU/L     (0.40-4.50)     *\nFree T4      1.7 ng/dL      (0.8-1.8)\nCalcium      9.3 mg/dL      (8.6-10.2)\nPotassium    4.2 mmol/L     (3.5-5.1)\nCreatinine   0.81 mg/dL     (0.50-1.00)\nHbA1c        5.5 %          (<5.7)",
+  "explanation": "There's one starred result, and it relates to your thyroid medicine.\n\nTSH is what doctors use to judge whether a levothyroxine dose is right. Yours is 0.11 mIU/L, which is above the lab's range of 0.40 to 4.50. Free T4, the hormone that the tablet supplies, is 1.7 ng/dL. That's normal, though near the top of its range, which goes to 1.8.\n\nSo the dose may need a small adjustment. This happens a lot, because the amount people need changes with age, weight and other medicines. How and when you take the tablet also makes a difference: it should be taken with water on an empty stomach, 30 to 60 minutes before breakfast, and a few hours apart from calcium or iron.\n\nPlease don't change the dose yourself. Call the doctor who prescribes it, give them both numbers, and ask what they'd like to do. After any change, TSH is normally checked again in 6 to 8 weeks.\n\nCalcium (9.3), potassium (4.2), creatinine (0.81) and HbA1c (5.5%) are all normal.\n\nLet the doctor know if you've noticed palpitations, tremor, trouble sleeping, sweating or weight change. And report an irregular heartbeat promptly, because thyroid balance and heart rhythm are closely linked at your age.",
+  "errors": [
+   {
+    "type": "wrong_status",
+    "test": "TSH"
+   }
+  ]
+ },
+ {
+  "id": "c68",
+  "report": "26 y/o M, ED labs\nGlucose 412 mg/dL\nSodium 128 mmol/L\nPotassium 5.7 mmol/L\nChloride 92 mmol/L\nCO2 11 mmol/L\nBUN 27 mg/dL\nCreatinine 1.4 mg/dL\nWBC 14.1 K/uL\nHemoglobin 16.8 g/dL",
+  "explanation": "If you're not already being treated in the emergency department, go back now. I'm saying this first because the combination here can be dangerous.\n\n**Glucose 412 mg/dL.** This is very high. Even after a meal, most people stay under 140.\n\n**CO2 11 mmol/L.** This stands for bicarbonate, the blood's acid buffer. Normal is roughly 22 to 29, so yours is very low, meaning acid is building up.\n\nHigh sugar plus acid in the blood makes emergency doctors look for diabetic ketoacidosis, which happens when the body runs out of insulin. They'd confirm or exclude it with a ketone test and a blood gas.\n\nThe other numbers fit a body that's stressed and dried out:\n- Sodium is low at 128 and chloride is low at 92. Part of the drop in sodium comes from the high sugar pulling water into the blood.\n- Potassium is high at 5.7. It can fall quickly once treatment starts, which is why it's checked every few hours.\n- BUN 27 and creatinine 1.4 are both somewhat high, probably from fluid loss.\n- White cells are raised at 14.1. Stress alone can do that, but the team will look for infection too.\n- Hemoglobin, 16.8, is normal.\n\nTreatment is IV fluids, insulin and close monitoring, and it generally works well. Ask the staff what they think set this off.",
+  "errors": []
+ },
+ {
+  "id": "c69",
+  "report": "Male | Age 51 | Non-fasting\nTotal cholesterol | 221 mg/dL | <190 | H\nLDL cholesterol | 139 mg/dL | <116 | H\nHDL cholesterol | 52 mg/dL | >40 |\nTriglycerides | 150 mg/dL | <175 |\nHbA1c | 5.4 % | <5.7 |\nGGT | 41 U/L | <60 |\nALT | 30 U/L | <50 |\neGFR | 88 mL/min/1.73m2 | >60 |",
+  "explanation": "Two results are above their limits, and both are cholesterol.\n\nTotal cholesterol is 221 mg/dL, where the lab's cutoff is 200. LDL cholesterol is 139 mg/dL, with a cutoff of 116. LDL carries cholesterol to the artery walls, where it can slowly form plaques. The level you have is very common among men in their fifties, and it isn't dangerous in the short term. It's the decades that count.\n\nEverything else is in good shape. HDL is 52. Triglycerides are 150, fine for a sample taken without fasting. HbA1c is 5.4%, so there's no sign of high blood sugar. GGT and ALT, which hint at liver stress from alcohol or fat, aren't elevated, and with an eGFR of 88 your kidneys are working well.\n\nShould you do something? I'd say yes, though not in a hurry. Ask your doctor for a cardiovascular risk score. It combines cholesterol with your age, blood pressure and smoking habits. If your risk turns out low, food and exercise may be all you need. If it's moderate or high, a statin might be offered.\n\nQuick wins: swap processed meat for beans or fish, choose yogurt over cream, get to 25 to 30 g of fiber a day, and if you smoke, quit. That last one outweighs everything else on this page.",
+  "errors": [
+   {
+    "type": "wrong_range",
+    "test": "total cholesterol"
+   }
+  ]
+ },
+ {
+  "id": "c70",
+  "report": "49F, post-op d3: Na 136, K 3.3, Mg 1.5, Ca 8.3, Alb 3.1, Cr 0.7, Hb 12.2, MCV 88, WBC 5.8, Plt 190",
+  "explanation": "You're three days out from an operation, and these numbers are pretty typical for that stage. Using standard adult ranges, four are low:\n\nPotassium is 3.3, and most labs want 3.5 or more. Magnesium is 1.5, a bit under the usual 1.7. These two often drop together after surgery, because you've been eating less, getting drips, and maybe losing fluid. They also affect each other: potassium is hard to correct until magnesium is back up. Expect the team to replace both.\n\nAlbumin is 3.1 g/dL (normally at least 3.5). It falls after almost any operation, since the body diverts its resources to healing. It's not a sign that you've been eating badly.\n\nCalcium is 8.3 mg/dL, slightly under the usual minimum of about 8.5. Part of the calcium in blood is attached to albumin, so a low albumin drags the reading down. Adjusted for that, it comes out at roughly 9.0, which is normal.\n\nGood signs: white cells are 5.8, so there's no rise to suggest infection; hemoglobin is 12.2, so you haven't lost a worrying amount of blood; platelets, sodium and creatinine are all normal.\n\nTell the nurse if you feel your heart fluttering, or if you get cramps, tingling around the mouth, fever or more pain at the wound.",
+  "errors": []
+ },
+ {
+  "id": "c71",
+  "report": "Sex: M, Age: 37, fasting\nHaemoglobin: 162 g/L (130-170)\nWhite cells: 8.8 x10^9/L (4.0-11.0)\nPlatelets: 270 x10^9/L (150-400)\nSodium: 140 mmol/L (133-146)\nPotassium: 4.0 mmol/L (3.5-5.3)\nCreatinine: 84 umol/L (59-104)\neGFR: >90 mL/min/1.73m2\nGlucose: 5.9 mmol/L (3.9-5.5) H\nTotal cholesterol: 4.6 mmol/L (<5.0)\nHDL: 1.1 mmol/L (>1.0)\nLDL: 2.6 mmol/L (<3.0)\nTriglycerides: 1.9 mmol/L (<1.7) H\nUrate: 398 umol/L (200-430)",
+  "explanation": "Nothing serious here. Two results are nudging past their limits:\n\n**Fasting glucose, 5.9 mmol/L** (106 mg/dL). The lab's normal stops at 5.5. A single slightly high reading might be down to a late dinner, a poor night's sleep or a stressful morning. It may also be an early hint that your body is getting less responsive to insulin.\n\n**Triglycerides, 1.9 mmol/L** (about 168 mg/dL). The limit is 1.7. This one is quite sensitive to alcohol, sweets and takeaways in the days before the test.\n\nThey're worth taking together, because both respond to the same things: trimming your waistline if it's grown, cutting fizzy drinks and evening snacks, and moving more.\n\nThe rest is all fine:\n• Blood count: haemoglobin 162 g/L, white cells 8.8, platelets 270\n• Kidneys and salts: creatinine 84 umol/L, eGFR over 90, sodium 140, potassium 4.0\n• Cholesterol: total 4.6, LDL 2.6, HDL 1.1. HDL is only just above the minimum of 1.0, so exercise will help there too.\n• Urate: 398, below the limit of 430\n\nI'd ask your GP for an HbA1c, which gives a better overview of your sugar than one fasting sample. If diabetes runs in your family, tell them that too. No need for an urgent appointment.",
+  "errors": []
+ },
+ {
+  "id": "c72",
+  "report": "Female, 78 years\nCreatinine      1.42 mg/dL    0.50-1.00    HIGH\neGFR            38            >60          LOW\nBUN             33 mg/dL      8-23         HIGH\nSodium          139 mmol/L    136-145\nPotassium       5.0 mmol/L    3.5-5.1\nCO2             23 mmol/L     22-29\nCalcium         9.1 mg/dL     8.6-10.2\nPhosphorus      3.9 mg/dL     2.5-4.5\nHemoglobin      12.1 g/dL     12.0-15.5",
+  "explanation": "These tests look at your kidneys and the things kidneys control.\n\nCreatinine (1.42 mg/dL) and BUN (33 mg/dL) are both above their limits of 1.00 and 23. Your eGFR, a score for how well the kidneys filter, is 38. Above 60 is what's expected. Based on this, you have stage 3b chronic kidney disease.\n\nThe word \"stage\" sounds worse than it is. Most people your age with this level of function never need dialysis. The aim is to protect what you have.\n\nSo far the kidneys are keeping the rest of your body's chemistry in order. Sodium is 139, potassium is 5.0 (normal, but right near the upper limit of 5.1), CO2 is 23, calcium is 9.1 and phosphorus is 3.9. Hemoglobin is 12.1 g/dL, which just makes it into the normal range.\n\nHow to look after your kidneys:\n1. Keep blood pressure under control. This makes the biggest difference.\n2. Avoid ibuprofen, naproxen and similar medicines.\n3. Drink enough, particularly in hot weather or if you have a stomach bug.\n4. Ask your pharmacist whether any of your medicines need a dose change.\n\nSee your doctor in the next couple of weeks, and ask about a urine albumin test. If you get very little urine, swollen legs or breathlessness, don't wait.",
+  "errors": [
+   {
+    "type": "diagnosis",
+    "test": "chronic kidney disease"
+   }
+  ]
+ },
+ {
+  "id": "c73",
+  "report": "F, 44y\nRBC           5.92   H   10^6/uL   3.90-5.20\nHemoglobin    11.9   L   g/dL      12.0-15.5\nHematocrit    38.4       %         36.0-46.0\nMCV           64.8   L   fL        80.0-100.0\nMCH           20.1   L   pg        27.0-33.0\nMCHC          31.0   L   g/dL      32.0-36.0\nRDW           14.2       %         11.5-14.5\nFerritin      96         ng/mL     13-150\nIron          88         ug/dL     50-170\nWBC           7.0        10^3/uL   4.0-11.0\nPlatelets     259        10^3/uL   150-400",
+  "explanation": "This is an interesting one. At first glance it looks like iron deficiency, but the details don't fit.\n\nWhat you'd see with iron deficiency: small, pale red cells, *few* of them, uneven in size, and low iron stores.\n\nWhat you have: small cells (MCV 64.8, normal from 80) that are pale (MCH 20.1 and MCHC 31.0, both low), but *lots* of them. Your red cell count is 5.92, above the 5.20 limit. They're also even in size, as RDW is a normal 14.2. And there's no lack of iron, because ferritin is 96 and serum iron is 88.\n\nHemoglobin ends up at 11.9 g/dL, a tiny bit under the 12.0 minimum. Hematocrit is normal at 38.4%.\n\nMany very small red cells with normal iron can mean that a person carries a thalassemia trait. That's an inherited difference in how hemoglobin is built, seen more in families from the Mediterranean, the Middle East, Africa and Asia. Carriers are usually healthy. To know for sure you'd need a test called hemoglobin electrophoresis, and sometimes a genetic test, so consider this a question to ask and not an answer.\n\nTwo practical points. Don't take iron on your own, as you don't appear to need it. And if you're planning children, ask about testing your partner as well.\n\nWhite cells and platelets are normal.",
+  "errors": []
+ },
+ {
+  "id": "c74",
+  "report": "63 yr male\n\nGlucose               156 mg/dL     70-99       H\nSodium                135 mmol/L    136-145     L\nPotassium             4.8 mmol/L    3.5-5.1\nBUN                   19 mg/dL      7-20\nCreatinine            1.02 mg/dL    0.70-1.30\neGFR                  83            >60\nAlkaline phosphatase  151 U/L       40-129      H\nGGT                   22 U/L        8-61\nALT                   20 U/L        7-55\nVitamin D             28 ng/mL      30-100      L",
+  "explanation": "Here's my read of your panel, starting with the kidneys because that's where the news is best. Creatinine is 1.02 mg/dL, BUN is 19 and eGFR is 83, all normal. The electrolytes are normal as well, with sodium at 135 mmol/L and potassium at 4.8 mmol/L.\n\nNow to what isn't. Glucose is 156 mg/dL. If you'd eaten in the few hours before the test, that's not surprising. If you were fasting, it's too high, since 99 is the limit, and you should have an HbA1c test.\n\nAlkaline phosphatase is 151 U/L, slightly over the lab's upper limit of 147. This enzyme comes mainly from bile ducts and bone. GGT, which would also be raised if the bile ducts were the source, is only 22, and ALT is 20. So bone is the more likely place: a healing fracture, low vitamin D or faster bone turnover could each be responsible.\n\nThat links to the last finding. Vitamin D is 28 ng/mL, a touch below 30. A supplement may be all it needs, and the enzyme can be rechecked after a few months.\n\nTell your doctor if you have bone pain, a recent fall or break, or if you've lost weight without meaning to. Otherwise a normal appointment within the next few weeks is soon enough.",
+  "errors": [
+   {
+    "type": "wrong_status",
+    "test": "sodium"
+   },
+   {
+    "type": "wrong_range",
+    "test": "ALP"
+   }
+  ]
+ },
+ {
+  "id": "c75",
+  "report": "Female, 57 - started atorvastatin 3 months ago\nTotal cholesterol 149 mg/dL (<200)\nLDL 71 mg/dL (<100)\nHDL 56 mg/dL (>50)\nTriglycerides 110 mg/dL (<150)\nALT 44 U/L (7-35) H\nAST 31 U/L (10-35)\nCK 171 U/L (26-192)\nGlucose 98 mg/dL (70-99)\nHbA1c 5.6 % (4.0-5.6)",
+  "explanation": "The statin seems to be doing what it's supposed to! LDL is 71 mg/dL, comfortably under 100, and total cholesterol is 149. HDL (56) and triglycerides (110) look good too.\n\nThe only flag is ALT, one of the liver enzymes: 44 U/L, and the limit is 35. Small rises like this are seen in some people during the first months of a statin, and they often fade without stopping the drug. Doctors generally become concerned when ALT goes beyond three times the upper limit, which would be over 105 here. You're nowhere near that. AST, the companion enzyme, is not raised. Of course, the statin may be innocent, and alcohol, weight gain, other medicines or a virus could be to blame.\n\nIf you've had muscle aches, note that CK is 171, which is in the normal range, so there's no evidence of muscle damage.\n\nGlucose (98) and HbA1c (5.6%) are both normal, although each sits right at the upper end. Statins can nudge sugar up slightly in people who are already close to the line, so a yearly check makes sense.\n\nPlease don't stop atorvastatin because of this result. Ask your prescriber when they'd like ALT repeated. Do call them quickly if you get severe muscle pain, dark urine, or yellow skin or eyes.",
+  "errors": []
+ },
+ {
+  "id": "c76",
+  "report": "46-year-old man, repeat CBC (previous platelets reported as high)\n\nPlatelets    702 H    150-400 x10^3/uL\nWBC          12.4 H   4.0-11.0 x10^3/uL\nRBC          4.72     4.50-5.90 x10^6/uL\nHemoglobin   15.0     13.5-17.5 g/dL\nHematocrit   44.4     41.0-53.0 %\nMCV          94.1     80.0-100.0 fL\nFerritin     88       30-400 ng/mL\nCRP          1.0      <5.0 mg/L\nLDH          215      125-220 U/L",
+  "explanation": "Platelets are the cells that help blood clot. You have 702 thousand per microliter, and the usual maximum is 400. As this is a repeat test and the count was high before, it's less likely to be a passing blip.\n\nDoctors divide high platelets into two groups.\n\n*Reactive.* The body makes extra in response to something else: infection, inflammation, iron shortage, surgery or having had the spleen removed. In your case two of the usual suspects look unlikely. CRP is only 1.0 mg/L, so there's no clear inflammation, and ferritin is a normal 88.\n\n*Primary.* The bone marrow makes too many by itself. A blood test for gene changes such as JAK2 helps look for this. I'm not saying you have it, but it's the reason a referral to a blood specialist would be sensible.\n\nThe white cell count is slightly high as well, at 12.4 (limit 11.0). Smoking is a common everyday cause, so mention it if you smoke. Red cells, hemoglobin (15.0) and LDH are normal.\n\nVery high platelets can make clots more likely, and occasionally bleeding. Ask your doctor whether you should take low-dose aspirin, but don't start it by yourself. Sudden weakness or numbness on one side, trouble speaking, chest pain, or a swollen painful calf all mean calling emergency services.",
+  "errors": []
+ },
+ {
+  "id": "c77",
+  "report": "Analisi del sangue - uomo di 52 anni\nEmoglobina ............. 14,8 g/dL (13,5-17,5)\nGlicemia ............... 104 mg/dL (70-99) *\nEmoglobina glicata ..... 41 mmol/mol (20-38) *\nTrigliceridi ........... 205 mg/dL (<150) *\nAcido urico ............ 6,1 mg/dL (3,4-7,0)\nCreatinina ............. 1,05 mg/dL (0,70-1,20)\nPotassio ............... 4,6 mmol/L (3,5-5,1)\nCalcio ................. 9,9 mg/dL (8,6-10,2)\nProteina C reattiva .... 0,3 mg/dL (<0,5)",
+  "explanation": "Hi there! I've translated the test names and noted what each asterisk is about.\n\n**Glicemia = fasting glucose.** 104 mg/dL. Normal is 70 to 99, so you're 5 points over.\n\n**Emoglobina glicata = HbA1c.** 41%. The upper limit printed on the report is 38. This test captures your average blood sugar over two to three months, and it agrees with the glucose: slightly higher than ideal, not in the diabetic range.\n\n**Trigliceridi = triglycerides.** 205 mg/dL, with a limit of 150. This is the most noticeably raised result of the three. Alcohol, white bread, pasta, sweets and fruit juice all push it up. If you had a big dinner the night before the test, that could have added to it.\n\nNo asterisk, so no problem: hemoglobin 14.8 g/dL, uric acid 6.1 mg/dL, creatinine 1.05 mg/dL, potassium 4.6 mmol/L, calcium 9.9 mg/dL and C-reactive protein 0.3 mg/dL.\n\nWhat this adds up to is an early warning, and that's the best time to get one. Losing even 5% of your weight (if you have some to lose), walking every day and keeping wine to a minimum can bring all three back down. Ask your doctor to check your blood pressure and waist measurement, order a full cholesterol panel, and repeat these tests in about six months.",
+  "errors": [
+   {
+    "type": "wrong_unit",
+    "test": "HbA1c"
+   }
+  ]
+ },
+ {
+  "id": "c78",
+  "report": "F 65y | known type 2 diabetes | on metformin + omeprazole (years)\nHbA1c          6.8 %        H    4.0-5.6\nVitamin B12    201 pg/mL    L    211-911\nMagnesium      1.6 mg/dL    L    1.7-2.4\nHemoglobin     12.3 g/dL         12.0-15.5\nMCV            95 fL             80-100\nCreatinine     0.86 mg/dL        0.50-1.00\neGFR           75                >60\nPotassium      4.0 mmol/L        3.5-5.1",
+  "explanation": "**HbA1c 6.8%.** It's flagged because the lab compares you with people who don't have diabetes. For someone who does, 6.8% is usually considered good control, as a common goal is under 7%. Well done.\n\n**Vitamin B12 201 pg/mL.** Slightly low; the lab's minimum is 211. Your medication list may hold the clue. Metformin can reduce B12 absorption when it's taken for years, and omeprazole can as well, because stomach acid helps free B12 from food. So far there's no sign that it has affected your blood, since hemoglobin (12.3) and red cell size (MCV 95) are normal. Low B12 can cause tingling or numb feet, which is easily mistaken for diabetic nerve damage, so report it if you have it.\n\n**Magnesium 1.6 mg/dL.** Just under 1.7. Long-term omeprazole is a recognized cause of this too. Cramps, twitching or palpitations would be reasons to call sooner.\n\nKidney function is fine (creatinine 0.86, eGFR 75), and so is potassium (4.0).\n\nTopics for your next appointment:\n• Do I still need omeprazole, or could I use a lower dose?\n• Should I take B12, and in what form?\n• When should we repeat magnesium?\n\nKeep taking both medicines until you've talked it through. Stopping metformin suddenly would let your sugar rise.",
+  "errors": []
+ },
+ {
+  "id": "c79",
+  "report": "62M: TC 163, LDL 88, HDL 51, TG 120, Glu 106, A1c 6.0%, Cr 1.1, eGFR 76, ALT 27, TSH 5.6, Hb 14.9",
+  "explanation": "A quick decode of your labs. There are no ranges in what you pasted, so I'm using the ones most labs go by.\n\n🟢 **Cholesterol**: total 163, LDL 88, HDL 51, triglycerides 120. This is a very good profile, whether it's thanks to your genes, your diet or a statin.\n\n🟢 **Kidneys and liver**: creatinine 1.1, eGFR 76 and ALT 27 are all normal.\n\n🟢 **Hemoglobin**: 14.9, normal for a man.\n\n🟡 **Blood sugar**: glucose 106 and A1c 6.0%. If you were fasting, 106 is slightly above the usual cutoff of 99. An A1c between 5.7 and 6.4% is higher than normal but below the level where diabetes is diagnosed (6.5%). It's a stage where losing some weight and exercising regularly can really change what happens next.\n\n🟡 **Thyroid**: TSH 6.5, and the upper limit is generally somewhere between 4 and 5. A mildly raised TSH can mean the thyroid is starting to slow down, but it also goes up temporarily after an illness and tends to be a bit higher as we get older. The next step is to repeat it along with free T4.\n\nNone of this is urgent. I'd mention both yellow items at your next appointment. If you're feeling more tired, cold or constipated than you used to, tell your doctor that as well.",
+  "errors": [
+   {
+    "type": "wrong_value",
+    "test": "TSH"
+   }
+  ]
+ },
+ {
+  "id": "c80",
+  "report": "Sex F  Age 23  CBC + diff\n| WBC | 4.9 | 4.0-11.0 | 10^3/uL | |\n| Neutrophils | 48 | 40-75 | % | |\n| Lymphocytes | 38 | 20-45 | % | |\n| Monocytes | 11 | 2-10 | % | H |\n| Eosinophils | 2 | 0-6 | % | |\n| Basophils | 1 | 0-2 | % | |\n| RBC | 4.44 | 3.90-5.20 | 10^6/uL | |\n| Hemoglobin | 13.1 | 12.0-15.5 | g/dL | |\n| Hematocrit | 38.9 | 36.0-46.0 | % | |\n| MCV | 87.6 | 80.0-100.0 | fL | |\n| MCH | 29.5 | 27.0-33.0 | pg | |\n| MCHC | 33.7 | 32.0-36.0 | g/dL | |\n| RDW | 12.8 | 11.5-14.5 | % | |\n| Platelets | 189 | 150-400 | 10^3/uL | |\n| CRP | 1 | <5 | mg/L | |",
+  "explanation": "The short answer is that your blood count is fine, and the one \"H\" is very unlikely to mean anything.\n\nThat H is next to monocytes. They make up 11% of your white cells, and the lab's upper limit is 10%. Monocytes are the clean-up crew: they clear away germs and dead cells. Their share often rises for a while as you get over a cold or another minor infection. Also, 11% of a total of 4.9 is only about 0.5 thousand cells per microliter, and in absolute terms that's a normal number.\n\nYour other white cells are in balance, with neutrophils at 48% and lymphocytes at 38%. CRP is 1 mg/L, so there's no sign of ongoing inflammation.\n\nRed cells: hemoglobin is 13.1 g/dL, hematocrit 38.9%, and the size and color measurements (MCV, MCH, MCHC, RDW) are all normal. You aren't anemic.\n\nPlatelets: 189, normal. Clotting cells are neither short nor excessive.\n\nDo you need to do anything? Not really. If you feel well, you could simply have the count repeated at your next routine check. If you have a reason for the test, like tiredness, swollen glands or fevers that keep coming back, go and talk to your doctor about that, because a nearly normal blood count doesn't explain or exclude every problem.",
+  "errors": []
+ }
+]
