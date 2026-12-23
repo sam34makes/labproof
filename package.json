@@ -1,0 +1,10 @@
+{
+  "name": "labproof",
+  "version": "0.1.0",
+  "description": "Checks whether an AI's explanation of a blood test matches the numbers in the report",
+  "license": "MIT",
+  "private": true,
+  "bin": { "labproof": "cli.js" },
+  "scripts": { "test": "node --test", "data": "node data/make.js" },
+  "engines": { "node": ">=20" }
+}
