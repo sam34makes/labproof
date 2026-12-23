@@ -1,0 +1,623 @@
+[
+ {
+  "train_people": 6963,
+  "test_people": 6234,
+  "results": {
+   "alone (saline lab)": {
+    "false_alarms": 0.0061,
+    "caught_at_10%": {
+     "saline": 0.685,
+     "dextrose": 0.002,
+     "ringer": 0.048,
+     "dextrose_saline": 0.16,
+     "mean": 0.224
+    },
+    "caught_at_20%": {
+     "saline": 0.999,
+     "dextrose": 0.0,
+     "ringer": 0.198,
+     "dextrose_saline": 0.533,
+     "mean": 0.433
+    },
+    "caught_at_30%": {
+     "saline": 1.0,
+     "dextrose": 0.0,
+     "ringer": 0.508,
+     "dextrose_saline": 0.543,
+     "mean": 0.513
+    },
+    "caught_at_50%": {
+     "saline": 1.0,
+     "dextrose": 0.0,
+     "ringer": 0.98,
+     "dextrose_saline": 0.669,
+     "mean": 0.662
+    }
+   },
+   "alone (dextrose lab)": {
+    "false_alarms": 0.0067,
+    "caught_at_10%": {
+     "saline": 0.016,
+     "dextrose": 1.0,
+     "ringer": 0.008,
+     "dextrose_saline": 1.0,
+     "mean": 0.506
+    },
+    "caught_at_20%": {
+     "saline": 0.06,
+     "dextrose": 1.0,
+     "ringer": 0.007,
+     "dextrose_saline": 1.0,
+     "mean": 0.517
+    },
+    "caught_at_30%": {
+     "saline": 0.699,
+     "dextrose": 1.0,
+     "ringer": 0.006,
+     "dextrose_saline": 1.0,
+     "mean": 0.676
+    },
+    "caught_at_50%": {
+     "saline": 1.0,
+     "dextrose": 1.0,
+     "ringer": 0.002,
+     "dextrose_saline": 1.0,
+     "mean": 0.751
+    }
+   },
+   "alone (ringer lab)": {
+    "false_alarms": 0.0093,
+    "caught_at_10%": {
+     "saline": 0.15,
+     "dextrose": 0.384,
+     "ringer": 0.161,
+     "dextrose_saline": 0.24,
+     "mean": 0.234
+    },
+    "caught_at_20%": {
+     "saline": 0.48,
+     "dextrose": 0.981,
+     "ringer": 0.805,
+     "dextrose_saline": 0.982,
+     "mean": 0.812
+    },
+    "caught_at_30%": {
+     "saline": 0.718,
+     "dextrose": 0.996,
+     "ringer": 0.987,
+     "dextrose_saline": 1.0,
+     "mean": 0.925
+    },
+    "caught_at_50%": {
+     "saline": 0.91,
+     "dextrose": 0.999,
+     "ringer": 1.0,
+     "dextrose_saline": 1.0,
+     "mean": 0.977
+    }
+   },
+   "alone (dextrose_saline lab)": {
+    "false_alarms": 0.008,
+    "caught_at_10%": {
+     "saline": 0.029,
+     "dextrose": 1.0,
+     "ringer": 0.011,
+     "dextrose_saline": 1.0,
+     "mean": 0.51
+    },
+    "caught_at_20%": {
+     "saline": 0.107,
+     "dextrose": 1.0,
+     "ringer": 0.015,
+     "dextrose_saline": 1.0,
+     "mean": 0.531
+    },
+    "caught_at_30%": {
+     "saline": 0.591,
+     "dextrose": 1.0,
+     "ringer": 0.022,
+     "dextrose_saline": 1.0,
+     "mean": 0.653
+    },
+    "caught_at_50%": {
+     "saline": 0.999,
+     "dextrose": 1.0,
+     "ringer": 0.042,
+     "dextrose_saline": 1.0,
+     "mean": 0.76
+    }
+   },
+   "swarm": {
+    "false_alarms": 0.0093,
+    "caught_at_10%": {
+     "saline": 0.569,
+     "dextrose": 1.0,
+     "ringer": 0.077,
+     "dextrose_saline": 0.999,
+     "mean": 0.661
+    },
+    "caught_at_20%": {
+     "saline": 0.998,
+     "dextrose": 1.0,
+     "ringer": 0.644,
+     "dextrose_saline": 1.0,
+     "mean": 0.911
+    },
+    "caught_at_30%": {
+     "saline": 1.0,
+     "dextrose": 1.0,
+     "ringer": 0.982,
+     "dextrose_saline": 1.0,
+     "mean": 0.996
+    },
+    "caught_at_50%": {
+     "saline": 1.0,
+     "dextrose": 1.0,
+     "ringer": 1.0,
+     "dextrose_saline": 1.0,
+     "mean": 1.0
+    }
+   },
+   "pooled data": {
+    "false_alarms": 0.0111,
+    "caught_at_10%": {
+     "saline": 0.634,
+     "dextrose": 1.0,
+     "ringer": 0.172,
+     "dextrose_saline": 0.998,
+     "mean": 0.701
+    },
+    "caught_at_20%": {
+     "saline": 0.998,
+     "dextrose": 1.0,
+     "ringer": 0.821,
+     "dextrose_saline": 1.0,
+     "mean": 0.955
+    },
+    "caught_at_30%": {
+     "saline": 1.0,
+     "dextrose": 1.0,
+     "ringer": 0.994,
+     "dextrose_saline": 1.0,
+     "mean": 0.998
+    },
+    "caught_at_50%": {
+     "saline": 1.0,
+     "dextrose": 1.0,
+     "ringer": 1.0,
+     "dextrose_saline": 1.0,
+     "mean": 1.0
+    }
+   },
+   "simple rule": {
+    "false_alarms": 0.0002,
+    "caught_at_10%": {
+     "mean": 0.15
+    },
+    "caught_at_20%": {
+     "mean": 0.682
+    },
+    "caught_at_30%": {
+     "mean": 0.747
+    },
+    "caught_at_50%": {
+     "mean": 0.75
+    }
+   }
+  }
+ },
+ {
+  "train_people": 6963,
+  "test_people": 6234,
+  "results": {
+   "alone (saline lab)": {
+    "false_alarms": 0.0042,
+    "caught_at_10%": {
+     "saline": 0.697,
+     "dextrose": 0.033,
+     "ringer": 0.028,
+     "dextrose_saline": 0.124,
+     "mean": 0.22
+    },
+    "caught_at_20%": {
+     "saline": 0.996,
+     "dextrose": 0.004,
+     "ringer": 0.081,
+     "dextrose_saline": 0.773,
+     "mean": 0.463
+    },
+    "caught_at_30%": {
+     "saline": 0.999,
+     "dextrose": 0.0,
+     "ringer": 0.184,
+     "dextrose_saline": 0.992,
+     "mean": 0.544
+    },
+    "caught_at_50%": {
+     "saline": 1.0,
+     "dextrose": 0.0,
+     "ringer": 0.54,
+     "dextrose_saline": 1.0,
+     "mean": 0.635
+    }
+   },
+   "alone (dextrose lab)": {
+    "false_alarms": 0.0103,
+    "caught_at_10%": {
+     "saline": 0.011,
+     "dextrose": 1.0,
+     "ringer": 0.012,
+     "dextrose_saline": 1.0,
+     "mean": 0.506
+    },
+    "caught_at_20%": {
+     "saline": 0.03,
+     "dextrose": 1.0,
+     "ringer": 0.013,
+     "dextrose_saline": 1.0,
+     "mean": 0.511
+    },
+    "caught_at_30%": {
+     "saline": 0.07,
+     "dextrose": 1.0,
+     "ringer": 0.013,
+     "dextrose_saline": 1.0,
+     "mean": 0.521
+    },
+    "caught_at_50%": {
+     "saline": 0.203,
+     "dextrose": 1.0,
+     "ringer": 0.011,
+     "dextrose_saline": 1.0,
+     "mean": 0.553
+    }
+   },
+   "alone (ringer lab)": {
+    "false_alarms": 0.0107,
+    "caught_at_10%": {
+     "saline": 0.123,
+     "dextrose": 0.697,
+     "ringer": 0.16,
+     "dextrose_saline": 0.511,
+     "mean": 0.373
+    },
+    "caught_at_20%": {
+     "saline": 0.612,
+     "dextrose": 0.888,
+     "ringer": 0.828,
+     "dextrose_saline": 0.991,
+     "mean": 0.83
+    },
+    "caught_at_30%": {
+     "saline": 0.962,
+     "dextrose": 0.409,
+     "ringer": 0.991,
+     "dextrose_saline": 0.998,
+     "mean": 0.84
+    },
+    "caught_at_50%": {
+     "saline": 0.997,
+     "dextrose": 0.158,
+     "ringer": 1.0,
+     "dextrose_saline": 1.0,
+     "mean": 0.789
+    }
+   },
+   "alone (dextrose_saline lab)": {
+    "false_alarms": 0.0098,
+    "caught_at_10%": {
+     "saline": 0.029,
+     "dextrose": 1.0,
+     "ringer": 0.015,
+     "dextrose_saline": 1.0,
+     "mean": 0.511
+    },
+    "caught_at_20%": {
+     "saline": 0.056,
+     "dextrose": 1.0,
+     "ringer": 0.018,
+     "dextrose_saline": 1.0,
+     "mean": 0.519
+    },
+    "caught_at_30%": {
+     "saline": 0.249,
+     "dextrose": 1.0,
+     "ringer": 0.02,
+     "dextrose_saline": 1.0,
+     "mean": 0.567
+    },
+    "caught_at_50%": {
+     "saline": 0.97,
+     "dextrose": 1.0,
+     "ringer": 0.019,
+     "dextrose_saline": 1.0,
+     "mean": 0.747
+    }
+   },
+   "swarm": {
+    "false_alarms": 0.0111,
+    "caught_at_10%": {
+     "saline": 0.589,
+     "dextrose": 1.0,
+     "ringer": 0.077,
+     "dextrose_saline": 1.0,
+     "mean": 0.666
+    },
+    "caught_at_20%": {
+     "saline": 1.0,
+     "dextrose": 1.0,
+     "ringer": 0.668,
+     "dextrose_saline": 1.0,
+     "mean": 0.917
+    },
+    "caught_at_30%": {
+     "saline": 1.0,
+     "dextrose": 1.0,
+     "ringer": 0.987,
+     "dextrose_saline": 1.0,
+     "mean": 0.997
+    },
+    "caught_at_50%": {
+     "saline": 1.0,
+     "dextrose": 1.0,
+     "ringer": 1.0,
+     "dextrose_saline": 1.0,
+     "mean": 1.0
+    }
+   },
+   "pooled data": {
+    "false_alarms": 0.0083,
+    "caught_at_10%": {
+     "saline": 0.664,
+     "dextrose": 1.0,
+     "ringer": 0.096,
+     "dextrose_saline": 1.0,
+     "mean": 0.69
+    },
+    "caught_at_20%": {
+     "saline": 0.999,
+     "dextrose": 1.0,
+     "ringer": 0.724,
+     "dextrose_saline": 1.0,
+     "mean": 0.931
+    },
+    "caught_at_30%": {
+     "saline": 1.0,
+     "dextrose": 1.0,
+     "ringer": 0.989,
+     "dextrose_saline": 1.0,
+     "mean": 0.997
+    },
+    "caught_at_50%": {
+     "saline": 1.0,
+     "dextrose": 1.0,
+     "ringer": 1.0,
+     "dextrose_saline": 1.0,
+     "mean": 1.0
+    }
+   },
+   "simple rule": {
+    "false_alarms": 0.0002,
+    "caught_at_10%": {
+     "mean": 0.15
+    },
+    "caught_at_20%": {
+     "mean": 0.682
+    },
+    "caught_at_30%": {
+     "mean": 0.747
+    },
+    "caught_at_50%": {
+     "mean": 0.75
+    }
+   }
+  }
+ },
+ {
+  "train_people": 6963,
+  "test_people": 6234,
+  "results": {
+   "alone (saline lab)": {
+    "false_alarms": 0.0106,
+    "caught_at_10%": {
+     "saline": 0.746,
+     "dextrose": 0.032,
+     "ringer": 0.066,
+     "dextrose_saline": 0.786,
+     "mean": 0.407
+    },
+    "caught_at_20%": {
+     "saline": 0.999,
+     "dextrose": 0.0,
+     "ringer": 0.256,
+     "dextrose_saline": 0.931,
+     "mean": 0.546
+    },
+    "caught_at_30%": {
+     "saline": 1.0,
+     "dextrose": 0.0,
+     "ringer": 0.629,
+     "dextrose_saline": 0.915,
+     "mean": 0.636
+    },
+    "caught_at_50%": {
+     "saline": 1.0,
+     "dextrose": 0.0,
+     "ringer": 0.98,
+     "dextrose_saline": 0.937,
+     "mean": 0.729
+    }
+   },
+   "alone (dextrose lab)": {
+    "false_alarms": 0.0107,
+    "caught_at_10%": {
+     "saline": 0.021,
+     "dextrose": 1.0,
+     "ringer": 0.012,
+     "dextrose_saline": 1.0,
+     "mean": 0.508
+    },
+    "caught_at_20%": {
+     "saline": 0.239,
+     "dextrose": 1.0,
+     "ringer": 0.014,
+     "dextrose_saline": 1.0,
+     "mean": 0.563
+    },
+    "caught_at_30%": {
+     "saline": 0.966,
+     "dextrose": 1.0,
+     "ringer": 0.019,
+     "dextrose_saline": 1.0,
+     "mean": 0.746
+    },
+    "caught_at_50%": {
+     "saline": 1.0,
+     "dextrose": 1.0,
+     "ringer": 0.026,
+     "dextrose_saline": 1.0,
+     "mean": 0.757
+    }
+   },
+   "alone (ringer lab)": {
+    "false_alarms": 0.0069,
+    "caught_at_10%": {
+     "saline": 0.161,
+     "dextrose": 0.191,
+     "ringer": 0.139,
+     "dextrose_saline": 0.01,
+     "mean": 0.125
+    },
+    "caught_at_20%": {
+     "saline": 0.438,
+     "dextrose": 0.702,
+     "ringer": 0.763,
+     "dextrose_saline": 0.226,
+     "mean": 0.532
+    },
+    "caught_at_30%": {
+     "saline": 0.53,
+     "dextrose": 1.0,
+     "ringer": 0.981,
+     "dextrose_saline": 0.927,
+     "mean": 0.86
+    },
+    "caught_at_50%": {
+     "saline": 0.621,
+     "dextrose": 0.851,
+     "ringer": 1.0,
+     "dextrose_saline": 1.0,
+     "mean": 0.868
+    }
+   },
+   "alone (dextrose_saline lab)": {
+    "false_alarms": 0.0109,
+    "caught_at_10%": {
+     "saline": 0.103,
+     "dextrose": 1.0,
+     "ringer": 0.012,
+     "dextrose_saline": 1.0,
+     "mean": 0.528
+    },
+    "caught_at_20%": {
+     "saline": 0.921,
+     "dextrose": 1.0,
+     "ringer": 0.013,
+     "dextrose_saline": 1.0,
+     "mean": 0.733
+    },
+    "caught_at_30%": {
+     "saline": 1.0,
+     "dextrose": 1.0,
+     "ringer": 0.013,
+     "dextrose_saline": 1.0,
+     "mean": 0.753
+    },
+    "caught_at_50%": {
+     "saline": 1.0,
+     "dextrose": 1.0,
+     "ringer": 0.008,
+     "dextrose_saline": 1.0,
+     "mean": 0.752
+    }
+   },
+   "swarm": {
+    "false_alarms": 0.0088,
+    "caught_at_10%": {
+     "saline": 0.606,
+     "dextrose": 1.0,
+     "ringer": 0.08,
+     "dextrose_saline": 1.0,
+     "mean": 0.671
+    },
+    "caught_at_20%": {
+     "saline": 1.0,
+     "dextrose": 1.0,
+     "ringer": 0.672,
+     "dextrose_saline": 1.0,
+     "mean": 0.918
+    },
+    "caught_at_30%": {
+     "saline": 1.0,
+     "dextrose": 1.0,
+     "ringer": 0.989,
+     "dextrose_saline": 1.0,
+     "mean": 0.997
+    },
+    "caught_at_50%": {
+     "saline": 1.0,
+     "dextrose": 1.0,
+     "ringer": 1.0,
+     "dextrose_saline": 1.0,
+     "mean": 1.0
+    }
+   },
+   "pooled data": {
+    "false_alarms": 0.0075,
+    "caught_at_10%": {
+     "saline": 0.581,
+     "dextrose": 0.998,
+     "ringer": 0.128,
+     "dextrose_saline": 0.999,
+     "mean": 0.676
+    },
+    "caught_at_20%": {
+     "saline": 0.998,
+     "dextrose": 1.0,
+     "ringer": 0.761,
+     "dextrose_saline": 1.0,
+     "mean": 0.94
+    },
+    "caught_at_30%": {
+     "saline": 1.0,
+     "dextrose": 1.0,
+     "ringer": 0.988,
+     "dextrose_saline": 1.0,
+     "mean": 0.997
+    },
+    "caught_at_50%": {
+     "saline": 1.0,
+     "dextrose": 1.0,
+     "ringer": 1.0,
+     "dextrose_saline": 1.0,
+     "mean": 1.0
+    }
+   },
+   "simple rule": {
+    "false_alarms": 0.0002,
+    "caught_at_10%": {
+     "mean": 0.15
+    },
+    "caught_at_20%": {
+     "mean": 0.682
+    },
+    "caught_at_30%": {
+     "mean": 0.747
+    },
+    "caught_at_50%": {
+     "mean": 0.75
+    }
+   }
+  }
+ }
+]
