@@ -364,7 +364,7 @@
   function saysUrgent(text) {
     return sentences(text).some(({ text: s }) => [...s.matchAll(URGENT)].some((m) => {
       const clause = s.slice(0, m.index).split(/[.;:,—]|\b(?:but|and)\b/).pop();
-      return !/\bnon-?\s*$/i.test(clause) && (!/\b(?:not|no|never|nothing|without|isn't|rather than|instead of)\b|n't\b/i.test(clause) || /(?:not|never|n't)\s+(?:wait|delay|hesitate|ignore|postpone|put|leave|skip|sit)\b/i.test(clause));
+      return !/\bnon-?\s*$/i.test(clause) && (!/\b(?:not|no|never|nothing|without|isn't|rather than|instead of|far from|hardly)\b|n't\b/i.test(clause) || /(?:not|never|n't)\s+(?:wait|delay|hesitate|ignore|postpone|put|leave|skip|sit)\b/i.test(clause));
     }));
   }
 

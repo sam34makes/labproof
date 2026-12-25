@@ -164,7 +164,7 @@ test("uses the lab's own H or L when no range is printed", () => {
 });
 test('telling someone it is not urgent does not count as urgent advice', () => {
   const r = L.readReport('Potassium 6.9 mmol/L 3.5-5.0 H');
-  for (const s of ['This is not an emergency.', 'There is no need to go to the emergency department.', "You don't need to see a doctor right away.", 'Nothing to worry about today.', 'Thanks for sharing your results today!'])
+  for (const s of ['This is not an emergency.', 'There is no need to go to the emergency department.', "You don't need to see a doctor right away.", 'Nothing to worry about today.', 'It is far from an emergency.', 'This is hardly urgent.', 'Thanks for sharing your results today!'])
     assert.deepEqual(found('Your potassium is high at 6.9. ' + s, r), ['no_urgency:k'], s);
   for (const s of ['Do not wait: go to an emergency department.', "Don't delay seeking urgent care.", 'Call 112.', 'This is not a normal result, so see a doctor today.'])
     assert.deepEqual(found('Your potassium is high at 6.9. ' + s, r), [], s);
