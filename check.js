@@ -47,14 +47,15 @@
   const unitOf = (c) => UNITS[c.charCodeAt(0) - MARK][0];
 
   function plain(s) {
-    return s.normalize('NFKC').replace(/[µμ]/g, 'u').replace(/×/g, 'x').replace(/[‐‑‒–—−]/g, (c) => (c === '—' ? ' — ' : '-')).replace(/[’‘]/g, "'");
+    return s.normalize('NFKC').replace(/[µμ]/g, 'u').replace(/×/g, 'x').replace(/(?<=\d)·(?=\d)/g, '.').replace(/[‐‑‒–—−]/g, (c) => (c === '—' ? ' — ' : '-')).replace(/[’‘]/g, "'");
   }
   function markUnits(s) {
     return s.toLowerCase().replace(unitRe, (...m) => String.fromCharCode(MARK + m.slice(1, UNITS.length + 1).findIndex((x) => x !== undefined)));
   }
 
   // "2,5" is a decimal in Italian and "250,000" is a thousand in English. Decide once per text.
-  const commaDecimal = (s) => /\d,\d{1,2}(?!\d)/.test(s.replace(/\d{1,3}(,\d{3})+/g, '')) && !/\d,\d{3}\.\d/.test(s);
+  // "0,005" is always a decimal, because no thousand starts with 0.
+  const commaDecimal = (s) => /(?<![\d.,])0,\d/.test(s) || /\d,\d{1,2}(?!\d)/.test(s.replace(/\d{1,3}(,\d{3})+/g, '')) && !/\d,\d{3}\.\d/.test(s);
   function number(s, comma) {
     s = s.replace(/[.,]+$/, '');
     if (comma) return parseFloat(/^\d{1,3}(\.\d{3})+(,|$)/.test(s) ? s.replace(/\./g, '').replace(',', '.') : s.replace(',', '.'));
@@ -72,12 +73,12 @@
   // ---------- agent 1: the reader ----------
 
   const DIFF = ['neut', 'lymph', 'mono', 'eos', 'baso'];
-  const FLAG = /(?<![a-z])(hh|ll|h|l|high|low|alto|basso)(?![a-z])|[↑↓]/;
+  const FLAG = /(?<![a-z])(hh|ll|h|l|high|low|alto|basso)(?![a-z])(?! risk)|[↑↓]/;
 
   function readRow(name, text, comma, raw) {
     let id = name.id;
     const absolute = /\babs(?:olute)?\b|#/i.test(raw);
-    let s = markUnits(text).replace(/\b25[\s-]*(?:oh|hydroxy)\w*/g, ' ').replace(/\d{4}-\d\d-\d\d|\d{1,2}[/.]\d{1,2}[/.]\d{2,4}|\b\d{1,2}:\d\d\b/g, ' ');
+    let s = markUnits(text).replace(/(?<![\d.,])(\d{1,3}) 000(?![\d.,])/g, '$1000').replace(/\b25[\s-]*(?:oh|hydroxy)\w*/g, ' ').replace(/\d{4}-\d\d-\d\d|\d{1,2}[/.]\d{1,2}[/.]\d{2,4}|\b\d{1,2}:\d\d\b/g, ' ');
     const unitChar = [...s].find(isUnit);
     let unit = unitChar ? unitOf(unitChar) : null;
     let lo = -Infinity, hi = Infinity, printed = false;
@@ -94,6 +95,17 @@
       if (limit) { printed = true; if (/[>≥]/.test(limit[1])) lo = number(limit[2], comma); else { lo = 0; hi = number(limit[2], comma); } }
     }
     const flag = (rest.match(FLAG) || [])[0];
+    // Bare numbers left over may be another date's result, and nothing says which one is current.
+    // A number after a word ("Plt 330, Fe 28") belongs to something that was not read.
+    const others = [];
+    let extra = null;
+    for (const m of rest.matchAll(new RegExp(`(?<![\\d.,/])${NUM}`, 'g'))) {
+      const before = rest.slice(0, m.index);
+      if (/(?:[<>≤≥]=?|up to|fino a|[-/])\s*$/.test(before) || /^\s*(?:-|h\b|hours?|days?|weeks?|months?|years?)/.test(rest.slice(m.index + m[0].length))) continue;
+      const words = before.replace(/up to|fino a/g, ' ').match(/\p{L}{2,}/gu);
+      if (!words && !/^0\d$/.test(m[0])) others.push(number(m[0], comma)); // "01" at the end is a lab code
+      else if (words && !extra && !/\b(?:ref\w*|normal\w*|range|limits?|target|goal|optimal|desirable|risk|prev\w*|prior|last|age|low|high)\b/.test(before)) extra = raw.trim().slice(Math.max(0, raw.trim().toLowerCase().indexOf(words[0])));
+    }
     const value = number(v[2], comma);
     if (DIFF.includes(id)) {
       const a = byId[id + '_abs'];
@@ -102,7 +114,7 @@
     const test = byId[id];
     if (unit === 'g/l' && test.unit === 'k/ul') unit = 'k/ul'; // "G/L" is giga per litre for cell counts
     return { id, name: test.name, value, text: v[2].replace(/[.,]+$/, ''), decimals: decimals(v[2]), comp: v[1] ? (/[<≤]/.test(v[1]) ? '<' : '>') : '', unit,
-      ref: printed ? [lo, hi] : null, flag: flag ? (/^h|alto|↑/.test(flag) ? 'high' : 'low') : null, raw: raw.trim() };
+      ref: printed ? [lo, hi] : null, flag: flag ? (/^h|alto|↑/.test(flag) ? 'high' : 'low') : null, others, extra, raw: raw.trim() };
   }
 
   const convert = (test, value, unit) => {
@@ -130,6 +142,18 @@
     return { sex, age };
   }
 
+  // A line with a word and then a number that is not only about the patient, the date or the paperwork
+  function looksLikeResult(s) {
+    if (/^\s*(?:dr|report|room|ward|bed)\b|\b(?:date|dob|born|collected|received|reported|printed|page|phone|tel|fax|id|mrn|order|accession|data|nato|nata|pagina|telefono)\b/i.test(s) && !/\d.*(?:%|[a-z]\/[a-z])/i.test(s)) return false;
+    const SEX = '(?:female|male|woman|man|femmina|maschio|donna|uomo|f|m)', AGE = '(?:age|aged|et[a\u00e0]|anni|years?|yrs?|y\\/?o?)';
+    const rest = markUnits(s).replace(/\d{4}-\d\d-\d\d|\d{1,2}[/.]\d{1,2}[/.]\d{2,4}|\b\d{1,2}:\d\d\b/g, ' ')
+      .replace(new RegExp(`(?<!\\p{L})(?:${SEX}|${AGE})[^\\p{L}\\d]*(?:${AGE}[^\\p{L}\\d]*)?\\d{1,3}(?![\\d.,]*\\d|\\s*[\ue000-\ue0ff])`, 'gu'), ' ')
+      .replace(new RegExp(`(?<![\\d.,])\\d{1,3}[^\\p{L}\\d]*(?:${AGE}|${SEX}|hours?|h|days?|weeks?|months?)(?!\\p{L})`, 'gu'), ' ');
+    const word = /\p{L}{2,}.*\p{Nd}/u.test(rest);
+    // After "Female, 74" a number is often a dose or a date, so ask for a unit such as mg/dL too.
+    return word && (rest.match(/\p{Nd}+/gu).length === s.match(/\p{Nd}+/gu).length || /\d\s*[\ue000-\ue0ff]/.test(rest));
+  }
+
   function readReport(text) {
     const clean = plain(text);
     const comma = commaDecimal(clean);
@@ -139,11 +163,15 @@
     const pieces = [];
     let open = null;
     const unread = [];
+    const named = []; // lines that name a known test, to check later that each one gave a result
     for (const line of clean.split(/\r?\n/)) {
       const s = line.replace(/[|\t;]/g, '  ').replace(/\*\*/g, '');
       if (!s.trim()) continue;
       const names = findNames(s);
-      const starts = names.length && /^[^\p{L}\d]*(?:(?:s|p|b|fs|fp|serum|plasma|blood|sangue|siero|absolute|abs|total|fasting|random|corrected|adjusted)\W*)?$/iu.test(s.slice(0, names[0].at));
+      const digits = /\p{Nd}/u.test(s);
+      const real = names.filter((n) => !(['k', 'mg'].includes(n.id) && /^ ?\/ ?(?:u|mc|mm|d?l)/i.test(s.slice(n.end)))); // the K in "K/uL" is not potassium
+      if (real.length && (digits || !/stud|panel|profil|screen/i.test(s))) named.push({ line: line.trim(), names: real, digits });
+      const starts = names.length && /^[^\p{L}\d]*(?:(?:\d{1,2}[.)]|\d{1,5}-\d)\s+)?(?:(?:s|p|b|fs|fp|serum|plasma|blood|sangue|siero|absolute|abs|total|fasting|random|corrected|adjusted)\W*)?$/iu.test(s.slice(0, names[0].at));
       const inLine = names.filter((n, i) => i === 0 || (/\d/.test(s.slice(names[i - 1].end, n.at)) && /^\s*(?:count|level)?\s*[:=]?\s*[<>]?\s*\d/i.test(s.slice(n.end))));
       if (starts || inLine.length > 1) {
         if (open) pieces.push(open);
@@ -155,12 +183,12 @@
           const piece = { name: n, text: s.slice(from, inLine[i + 1] ? inLine[i + 1].at : undefined), raw: s.slice(n.at, inLine[i + 1] ? inLine[i + 1].at : undefined) };
           if (/\d/.test(piece.text)) pieces.push(piece); else open = piece;
         });
-      } else if (open && !/\p{L}{4,}/u.test(s.replace(/high|normal|range|cells/gi, ''))) {
+      } else if (open && !/\p{L}{4,}/u.test(markUnits(s).replace(/high|normal|range|cells/gi, ''))) {
         open.text += '  ' + s; open.raw += ' ' + s.trim();
       } else {
         if (open && /\d/.test(open.text)) pieces.push(open);
         open = null;
-        if (/\p{L}{2,}.*\s[<>]?\d+(?:[.,]\d+)?\b.*(?:\/|%|-)/u.test(s) && !/\b(?:age|date|sex|dob|years?|collected|patient|anni|data|female|male)\b/i.test(s)) unread.push(line.trim());
+        if (looksLikeResult(s)) unread.push(line.trim());
       }
     }
     if (open && /\d/.test(open.text)) pieces.push(open);
@@ -170,6 +198,12 @@
       if (byId[p.name.id].skip) continue;
       const row = readRow(p.name, p.text, comma, p.raw);
       if (row && !rows.some((r) => r.id === row.id && r.value === row.value)) rows.push(row);
+      if (row && row.extra) unread.push(row.extra);
+    }
+    // A test that is named but gave no result must not disappear without a word.
+    const got = (id) => rows.some((r) => r.id === id || r.id === id + '_abs');
+    for (const { line, names, digits } of named) {
+      if (!unread.includes(line) && names.some((n) => (byId[n.id].skip ? digits : !got(n.id)))) unread.push(line);
     }
     const report = { rows, sex, age, unread, comma };
     for (const r of rows) judge(r, report);
@@ -187,7 +221,18 @@
     const v = r.value + (r.comp === '<' ? -1e-9 : r.comp === '>' ? 1e-9 : 0);
     const place = (x, [lo, hi]) => (x < lo ? 'low' : x > hi ? 'high' : 'normal');
     r.status = null;
-    if (r.ref) { r.status = place(v, r.ref); r.from = 'report'; return; }
+    if (r.ref) { r.status = place(v, r.ref); r.from = 'report'; }
+    // Two results on one line: if the choice matters, say so instead of picking one.
+    const fits = (x) => inside(convert(t, x, r.unit), t.ok);
+    if (fits(r.value)) r.others = r.others.filter(fits);
+    if (r.others.length) {
+      const label = (x) => (r.ref ? place(x, r.ref) : place(convert(t, x, r.unit), t.ref || t[sex] || t.m));
+      const danger = (x) => Boolean(t.crit) && (convert(t, x, r.unit) <= t.crit[0] || convert(t, x, r.unit) >= t.crit[1]);
+      r.unclear = r.others.some((x) => label(x) !== label(v) || danger(x) !== danger(r.value));
+      if (r.others.some((x) => label(x) !== label(v))) { r.status = null; return; }
+    }
+    if (r.ref) return;
+    if (r.flag) { r.status = r.flag; r.from = 'flag'; return; } // no range printed, but the lab marked it
     if (age !== null && age < 18) return; // the built-in ranges are for adults
     const refs = t.m ? (sex ? [t[sex]] : [t.m, t.f]) : [t.ref];
     const all = new Set(refs.map((ref) => place(r.std, ref)));
@@ -204,6 +249,20 @@
   const NICE = { 'k/ul': '×10³/µL', 'm/ul': '×10⁶/µL', '/ul': '/µL', 'umol/l': 'µmol/L', 'ug/dl': 'µg/dL', 'ug/l': 'µg/L', 'ml/min': 'mL/min', 'miu/l': 'mIU/L', 'meq/l': 'mEq/L', 'u/l': 'U/L', fl: 'fL', um3: 'µm³' };
   const unitName = (u) => NICE[u] || u.replace(/\/(d?)l$/, '/$1L').replace('/ml', '/mL');
   const rangeText = ([lo, hi]) => (hi === Infinity ? `≥${lo}` : lo <= 0 ? `≤${hi}` : `${lo}–${hi}`);
+
+  function readerAgent({ rows }) {
+    const out = [];
+    for (const r of rows.filter((x) => x.unclear)) {
+      const c = byId[r.id].crit, all = [r.value, ...r.others];
+      const danger = c && all.map((x) => convert(byId[r.id], x, r.unit)).some((x) => inside(x, byId[r.id].ok) && (x <= c[0] || x >= c[1]));
+      out.push({ agent: 'reader', level: danger ? 'urgent' : 'warn', tests: [r.id], text: `${r.name} has more than one number on its line (${all.join(', ')}), and LabProof cannot tell which is the current result. Keep only the newest one, write its range like 3.5-5.0, and check again.${danger ? ' One of them is at a level many labs phone through at once. If it is the newest, contact a clinician or urgent care now.' : ''}` });
+    }
+    for (const id of new Set(rows.map((r) => r.id))) {
+      const same = rows.filter((r) => r.id === id);
+      if (new Set(same.map((r) => r.status)).size > 1) out.push({ agent: 'reader', level: 'warn', tests: [id], text: `${same[0].name} appears more than once with different labels (${same.map(show).join(', ')}). An explanation that matches either one is accepted, so keep only the newest result and check again.` });
+    }
+    return out;
+  }
 
   function unitAgent({ rows }) {
     const out = [];
@@ -223,11 +282,11 @@
     const out = [];
     for (const r of rows) {
       const c = byId[r.id].crit;
-      if (c && inside(r.std, byId[r.id].ok) && (r.std <= c[0] || r.std >= c[1])) {
+      if (c && !r.unclear && inside(r.std, byId[r.id].ok) && (r.std <= c[0] || r.std >= c[1])) {
         r.critical = true;
         out.push({ agent: 'limits', level: 'urgent', tests: [r.id], text: `${r.name} ${show(r)} is at a level many labs phone through at once (average US limits: ${c[0]} and ${c[1]} ${unitName(byId[r.id].unit)}). Contact a clinician or urgent care now.` });
       }
-      if (r.flag && r.ref && r.flag !== r.status) {
+      if (r.flag && r.ref && !r.unclear && r.flag !== r.status) {
         out.push({ agent: 'limits', level: 'warn', tests: [r.id], text: `${r.name} is flagged ${r.flag}, but ${show(r)} is ${r.status} by the printed range ${rangeText(r.ref)}.` });
       }
     }
@@ -282,7 +341,7 @@
   }
 
   function checkReport(report) {
-    return [unitAgent, limitAgent, mathAgent, sampleAgent].flatMap((agent) => agent(report));
+    return [readerAgent, unitAgent, limitAgent, mathAgent, sampleAgent].flatMap((agent) => agent(report));
   }
 
   // ---------- agent 6: the explanation checker ----------
@@ -300,13 +359,22 @@
   const DISEASE = /(?:iron[- ]deficiency|pernicious|b12[- ]deficiency)?\s*an(?:a)?emia|(?:pre-?|type [12] )?diabet(?:es|ic)|hyp(?:o|er)thyroidism|(?:chronic )?kidney (?:disease|failure|injury)|liver (?:disease|failure|damage)|hepatitis|cirrhosis|fatty liver|gout|leuk(?:a)?emia|lymphoma|(?:multiple )?myeloma|cancer|(?:bacterial |viral )?infection|(?:iron|vitamin [bd]\d*|folate) deficiency|thalass(?:a)?emia|heart disease|h(?:a)?emochromatosis|pancreatitis|hyperlipid(?:a)?emia|hypercholesterol(?:a)?emia|metabolic syndrome|gallstones|gilbert'?s syndrome|hashimoto|graves'?(?: disease)?|celiac|rhabdomyolysis|autoimmune disease|hyperparathyroidism/i;
   const DISEASE_END = '(?![\\w-])';
   const HEDGE = /\b(?:may|might|could|can|possibl[ey]|suggests?|if|whether|likely|consistent with|sometimes|often|ask|rule out|check for|risk|not|no|n't|doesn't|isn't|don't|before|unless|would|signs? of|concern|family history|point(?:s|ing)? to|seen (?:in|with)|common in|people with|screen|threshold|range for|criteria|known|already|history|usually|commonly|typically|called|such as|cause of|enough for)\b|n't\b|\?/i;
-  const URGENT = /urgent|emergency|right away|immediately|as soon as possible|today|same[- ]day|without delay|call (?:your|a|the) (?:doctor|clinic)|911|112|\b999\b|promptly|\bER\b|A&E/i;
+  const URGENT = /urgent|emergency|right away|immediately|as soon as possible|same[- ]day|without delay|call (?:your|a|the) (?:doctor|clinic)|\b(?:call|dial|phone|ring)\s+(?:911|112|999)\b|promptly|\bER\b|A&E|\b(?:call|see|contact|phone|ring|visit|go|get|seek|speak|talk|doctor|clinic|hospital|care|help|attention|checked|seen|repeated)\b[^.;:]{0,60}\btoday\b|\btoday\b[^.;:]{0,30}\b(?:call|see|contact|go to|seek)\b/gi;
+  // "This is not an emergency" is the opposite of urgent advice, but "do not wait, call today" is urgent.
+  function saysUrgent(text) {
+    return sentences(text).some(({ text: s }) => [...s.matchAll(URGENT)].some((m) => {
+      const clause = s.slice(0, m.index).split(/[.;:,—]|\b(?:but|and)\b/).pop();
+      return !/\bnon-?\s*$/i.test(clause) && (!/\b(?:not|no|never|nothing|without|isn't|rather than|instead of|far from|hardly)\b|n't\b/i.test(clause) || /(?:not|never|n't)\s+(?:wait|delay|hesitate|ignore|postpone|put|leave|skip|sit)\b/i.test(clause));
+    }));
+  }
 
   // "Within the normal range" and friends become one word, so "normal" inside them is not read twice.
   function markStatus(s) {
     const lim = "(?:the |your |its |this |that |our |their |a |lab'?s? |laboratory'?s? |report'?s? |printed |listed |usual |typical |standard |expected |healthy |normal |reference |adult |upper |lower |end |edge |limit |cutoff |top |bottom |of |women'?s? |men'?s? |female |male )*(?:range|limits?|normal|cutoff|interval|end|edge|average)";
     const own = "(?:the |your |its |their |this |that |lab'?s? |laboratory'?s? |report'?s? |printed |listed |usual |typical |normal |reference |respective )*";
     return s
+      // "Your potassium is fine" says normal. Not after "high" or a limit, as in "HDL is high, which is good" or "under 5 is fine".
+      .replace(/^(?!(?:this|that|it|these|those|they)\b)((?:(?!\b(?:high|higher|low|lower|above|below|over|under|elevated|raised|increased|decreased|reduced|less|more|up to)\b).)*?\b(?:(?:is|are|was|were|looks?|seems?)\s+|(?<=\p{L}):\s*)(?:(?:all|both|also|just|perfectly|completely|totally|absolutely|entirely) )*)(?:fine|good|great|ok|okay|healthy|excellent)(?=\s*(?:$|[.,;:!)—]))/u, '$1‹fine›')
       .replace(new RegExp(`\\b(?:under|below|beneath|less than|lower than|within) ${own}(?:upper )?(?:limits?|cut-?offs?|maximum|ceiling)\\b`, 'g'), (m) => '‹not high›'.padEnd(m.length, ' '))
       .replace(new RegExp(`\\b(?:above|over) ${own}(?:lower limits?|minimum|floor)\\b`, 'g'), (m) => '‹not low›'.padEnd(m.length, ' '))
       .replace(/\b(?:above|over|below|under|beyond|past|short of)\s+(?:the |your |a )?(?:\w+ )?(?:ideal|optimal|optimum|target|desirable|goal|recommended)\b/g, (m) => '‹skip›'.padEnd(m.length, ' '))
@@ -320,7 +388,7 @@
       .replace(/\b(?:normal|reference|usual|typical|expected|standard|healthy)\s*(?:adult )?(?:range|limits?|interval|values?|levels?)?\s*(?:for \w+ )?(?:is|are|:|=|of|being|runs?|\(|-)?\s*(?=(?:about |around |roughly |between |under |over |below |above |less than |up to |at least |[<>≤≥(~])?\s*\d)/g, (m) => '‹range›'.padEnd(m.length, ' '))
       .replace(/\b(?:the|a|your|its) (?:normal|reference|usual) (?:range|limits?|interval)\b/g, (m) => '‹range›'.padEnd(m.length, ' '));
   }
-  const STATUS = /‹(high|low|normal|abnormal|not high|not low)›|\b(high|higher|elevated|raised|increased|low|lower|decreased|reduced|normal|abnormal|unremarkable|in range|on target)\b/g;
+  const STATUS = /‹(high|low|normal|fine|abnormal|not high|not low)›|\b(high|higher|elevated|raised|increased|low|lower|decreased|reduced|normal|abnormal|unremarkable|in range|on target)\b/g;
   const KIND = { higher: 'high', elevated: 'high', raised: 'high', increased: 'high', lower: 'low', decreased: 'low', reduced: 'low', unremarkable: 'normal', 'in range': 'normal', 'on target': 'normal' };
   const GENERAL = /\b(?:if|when|whenever|whether|unless|can|may|might|could|would|should|sometimes|often|usually|typically|tends?|people|someone|to (?:be|become|get|keep|bring|make)|used to|than|rather|instead|wants?)\b/;
 
@@ -333,7 +401,7 @@
       if (last && /^(?:[\s,/&:]|\b(?:and|or|nor|as well as|plus|both|your|the|levels?|counts?|results?|total|at|of|is|was|were)\b)*$/.test(between) && !/\b(?:is|was|were)\b.*\S/.test(between)) { last.ids.push(n.id); last.end = n.end; } else groups.push({ ids: [n.id], at: n.at, end: n.end });
     }
     for (const m of s.matchAll(STATUS)) {
-      const kind = m[1] || KIND[m[2]] || m[2];
+      const kind = m[1] === 'fine' ? 'normal' : m[1] || KIND[m[2]] || m[2];
       const at = m.index, end = at + m[0].length;
       const after = s.slice(end), before = s.slice(0, at);
       if (/\b(?:if|when|whenever|unless|whether)\b[^,.;]*$/.test(before)) continue; // "if your potassium is low..."
@@ -375,7 +443,7 @@
 
       function push(g, negated, border) {
         const claim = negated ? { high: 'not high', low: 'not low', normal: 'abnormal', abnormal: 'normal', 'not high': 'high', 'not low': 'low' }[kind] : kind;
-        for (const id of g.ids) claims.push({ id, claim, border });
+        for (const id of g.ids) if (m[1] !== 'fine' || id !== 'hdl') claims.push({ id, claim, border });
       }
     }
     return claims;
@@ -492,7 +560,7 @@
         if (judged.some((r) => agrees(c.claim, r.status))) { confirmed.push({ type: 'status', test: c.id }); continue; }
         const r = judged[0];
         if (r.near || c.border) continue;
-        add('wrong_status', c.id, sentence, `Says ${r.name} is ${c.claim}. The report shows ${show(r)}, which is ${r.status} (${r.from === 'report' ? 'printed' : 'typical adult'} range ${rangeText(r.ref || r.typical || byId[r.id].ref || byId[r.id].m)}).`);
+        add('wrong_status', c.id, sentence, `Says ${r.name} is ${c.claim}. The report shows ${show(r)}, which is ${r.status} (${r.from === 'flag' ? 'marked by the lab, no range printed' : `${r.from === 'report' ? 'printed' : 'typical adult'} range ${rangeText(r.ref || r.typical || byId[r.id].ref || byId[r.id].m)}`}).`);
       }
 
       // numbers
@@ -605,18 +673,32 @@ const STATED = ['\\byou (?:clearly |definitely |do |now |also )*(?:have|are)', "
       if (r.status && r.status !== 'normal' && !r.near && !mentioned(r)) add('left_out', r.id, null, `${r.name} ${show(r)} is ${r.status}, but the explanation never mentions it.`);
     }
     limitAgent(report);
-    for (const r of rows) if (r.critical && !URGENT.test(clean)) add('no_urgency', r.id, null, `${r.name} ${show(r)} is at a level labs usually phone through, but the explanation does not say to get help quickly.`);
+    for (const r of rows) if (r.critical && !saysUrgent(clean)) add('no_urgency', r.id, null, `${r.name} ${show(r)} is at a level labs usually phone through, but the explanation does not say to get help quickly.`);
     return { findings, confirmed, unknown };
+  }
+
+  // The headline, and what it does not cover. "No mismatches" must never hide a line that was not read.
+  function verdict(report, answer) {
+    const gaps = [], n = answer.findings.length;
+    const names = (list) => [...new Set(list)].join(', ');
+    if (report.unread.length) gaps.push(`${report.unread.length} line${report.unread.length > 1 ? 's' : ''} of the report could not be read (${report.unread.join(' · ')})`);
+    const unclear = report.rows.filter((r) => r.unclear), unjudged = report.rows.filter((r) => !r.status && !r.unclear);
+    if (unclear.length) gaps.push(`more than one number on the line for ${names(unclear.map((r) => r.name))}`);
+    const complete = !gaps.length && (n > 0 || answer.confirmed.length > 0);
+    if (unjudged.length) gaps.push(`no high or low label could be worked out for ${names(unjudged.map((r) => r.name))}`);
+    if (answer.unknown.length) gaps.push(`the explanation describes ${names(answer.unknown.map((id) => byId[id].name))}, which was not found in the report`);
+    const text = n ? `${n} problem${n > 1 ? 's' : ''} found in the explanation` : !answer.confirmed.length ? 'Nothing in the explanation could be checked' : gaps.length ? 'No mismatches found, but not everything was checked' : 'No mismatches found';
+    return { text, gaps, complete };
   }
 
   // A prompt for any chatbot, with the facts already worked out so it has less to get wrong.
   function makePrompt(report) {
-    const facts = report.rows.map((r) => `- ${r.name}: ${show(r)}${r.ref ? `, printed range ${rangeText(r.ref)}` : ''}${r.status ? `, ${r.status}` : ''}${r.status && r.from === 'typical' ? ' by typical adult ranges (none printed)' : ''}`);
+    const facts = report.rows.map((r) => `- ${r.name}: ${show(r)}${r.ref ? `, printed range ${rangeText(r.ref)}` : ''}${r.status ? `, ${r.status}` : ''}${r.status && r.from === 'typical' ? ' by typical adult ranges (none printed)' : ''}${r.unclear ? `, but the line also has ${r.others.join(', ')}` : ''}`);
     const notes = checkReport(report).map((f) => `- ${f.text}`);
     return [`Explain these blood results to me in plain English.${report.sex ? ` Sex: ${report.sex === 'f' ? 'female' : 'male'}.` : ''}${report.age ? ` Age: ${report.age}.` : ''}`, '', 'Results (already checked, so do not change any number, unit, range or high/low label):', ...facts,
       ...(notes.length ? ['', 'Notes from the checker:', ...notes] : []), '', 'Rules: mention every high or low result. Say what could cause it as a possibility, never as a diagnosis. Say which results need quick attention. End with questions I can ask my doctor.'].join('\n');
   }
 
-  const api = { readReport, checkReport, checkExplanation, makePrompt, fluidScore, show, rangeText, unitName, TESTS };
+  const api = { readReport, checkReport, checkExplanation, verdict, makePrompt, fluidScore, show, rangeText, unitName, TESTS };
   if (node) module.exports = api; else root.LabProof = api;
 })(globalThis);

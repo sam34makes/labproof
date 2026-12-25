@@ -106,10 +106,11 @@ function check() {
   if (!report.rows.length) return;
   const notes = LabProof.checkReport(report);
   if (answer) {
-    const { findings, confirmed } = LabProof.checkExplanation(report, answer);
-    const n = findings.length, c = confirmed.length;
-    $('verdict').textContent = n ? `${n} problem${n > 1 ? 's' : ''} found in the explanation` : c ? 'No mismatches found' : 'Nothing in the explanation could be checked';
-    $('findings').replaceChildren(...findings.map((f) => item(f, f.type === 'no_urgency')), item({ text: `${c} statement${c === 1 ? '' : 's'} matched the report. Anything else in the text, such as causes and advice, was not checked.` }));
+    const result = LabProof.checkExplanation(report, answer);
+    const { findings, confirmed } = result, { text, gaps } = LabProof.verdict(report, result);
+    const c = confirmed.length;
+    $('verdict').textContent = text;
+    $('findings').replaceChildren(...findings.map((f) => item(f, f.type === 'no_urgency')), ...gaps.map((g) => item({ text: 'Not checked: ' + g + '.' })), item({ text: `${c} statement${c === 1 ? '' : 's'} matched the report. Anything else in the text, such as causes and advice, was not checked.` }));
     $('s1').hidden = false;
   }
   $('notes').replaceChildren(...notes.map((f) => item(f, f.level === 'urgent')));
@@ -130,7 +131,7 @@ $('prompt').onclick = async () => {
   const report = LabProof.readReport($('report').value);
   if (!report.rows.length) { $('said').textContent = 'Paste a report first.'; return; }
   const text = LabProof.makePrompt(report);
-  try { await navigator.clipboard.writeText(text); $('said').textContent = 'Copied. Remember that an AI service will see what you paste.'; }
+  try { await navigator.clipboard.writeText(text); $('said').textContent = (report.unread.length ? 'Copied, but without the lines LabProof could not read. ' : 'Copied. ') + 'Remember that an AI service will see what you paste.'; }
   catch { $('answer').value = text; $('said').textContent = 'Could not copy, so the prompt is in the box on the right.'; }
 };
 [$('report').value, $('answer').value] = EXAMPLE;
