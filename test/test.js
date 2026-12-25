@@ -110,3 +110,69 @@ test('reads limits, comparisons and groups the way people write them', () => {
   for (const [s, type] of [["Your LDL is 145, above the lab's limit of 160.", 'wrong_range'], ['ALT is 62; the top of the range is 40.', 'wrong_range'], ['Ferritin is 9, while at least 30 is expected.', 'wrong_range'], ['Sodium is slightly low.', 'wrong_status'],
     ['Potassium is 4.7.', 'wrong_value'], ["ALT isn't raised.", 'wrong_status'], ['Hemoglobin is 11.1 g/L.', 'wrong_unit']]) assert.deepEqual(types(s), [type], s);
 });
+
+// ---------- a gap in the reading must never look like a clean result ----------
+
+const verdict = (r, text) => { const rep = L.readReport(r); return L.verdict(rep, L.checkExplanation(rep, text)); };
+const NA = 'Sodium 139 mmol/L 136-145';
+test('every line with a result that was not read is reported', () => {
+  for (const line of ['Troponin 2500', 'Repeat potassium 6.9 mmol/L', 'Potassium ٦.٩ mmol/L', 'Potassium hemolyzed', 'Potassium6.9mmol/L', 'Ionized calcium 0.7 mmol/L 1.12-1.32', 'Troponin T (male) 2500 ng/L'])
+    assert.deepEqual(L.readReport(NA + '\n' + line).unread, [line]);
+  assert.deepEqual(L.readReport('Potassium Sodium\n4.1 112\n3.5-5.0 136-145').unread, ['Potassium Sodium']);
+  assert.deepEqual(L.readReport('Plt 330 K/uL, Fe 28 ug/dL').unread, ['Fe 28 ug/dL']);
+  for (const line of ['Female, 34 years', 'M / 49', 'Sesso: F   Età: 45 anni', 'Collected 12/20/2026 08:30', 'WBC 7.5 K/uL 4.5-11.0', 'Potassium 4.2 mmol/L 3.5-5.2 01', 'Iron, TIBC and ferritin panel'])
+    assert.deepEqual(L.readReport(NA + '\n' + line).unread, [], line);
+});
+test('the verdict says when part of the report was not checked', () => {
+  assert.deepEqual(verdict(NA, 'Your sodium is normal.'), { text: 'No mismatches found', gaps: [], complete: true });
+  const v = verdict(NA + '\nTroponin 2500', 'Your sodium is normal.');
+  assert.equal(v.text, 'No mismatches found, but not everything was checked');
+  assert.match(v.gaps[0], /Troponin 2500/);
+  assert.equal(v.complete, false);
+  assert.equal(verdict(NA, 'Drink more water.').complete, false);
+  assert.match(verdict(NA, 'Sodium is normal. Potassium is normal.').gaps[0], /Potassium, which was not found/);
+});
+test('the command line does not exit with 0 when part of the report was not read', () => {
+  const dir = fs.mkdtempSync(path.join(require('os').tmpdir(), 'labproof-'));
+  const run = (r, e) => { fs.writeFileSync(path.join(dir, 'r'), r); fs.writeFileSync(path.join(dir, 'e'), e); return spawnSync('node', [path.join(__dirname, '../cli.js'), path.join(dir, 'r'), path.join(dir, 'e')], { encoding: 'utf8' }); };
+  const gap = run(NA + '\nTroponin 2500', 'Your sodium is normal.');
+  assert.equal(gap.status, 2);
+  assert.match(gap.stdout, /not everything was checked/);
+  assert.equal(run(NA, 'Your sodium is normal.').status, 0);
+  fs.rmSync(dir, { recursive: true });
+});
+test('two results on one line are not silently reduced to the first', () => {
+  const r = L.readReport('Potassium 4.2 6.9 mmol/L 3.5-5.0');
+  assert.equal(r.rows[0].status, null);
+  assert.equal(L.checkReport(r)[0].level, 'urgent');
+  assert.equal(verdict('Potassium 4.2 6.9 mmol/L 3.5-5.0\n' + NA, 'Potassium and sodium are normal.').complete, false);
+  assert.ok(L.checkReport(L.readReport('Potassium 5.9 6.9 mmol/L 3.5-5.0')).some((n) => n.level === 'urgent'));
+  assert.ok(L.checkReport(L.readReport('Potassium 4.2 mmol/L 3.5-5.0\nPotassium 5.9 mmol/L 3.5-5.0')).some((n) => /more than once/.test(n.text)));
+  assert.equal(read('Potassium 4.2 4.4 mmol/L 3.5-5.0').k.status, 'normal'); // both normal, so nothing to warn about
+});
+test('reads numbers written with a space, a raised dot or a leading zero and comma', () => {
+  assert.deepEqual([read('Platelets 12 000 /uL 150 000 - 400 000').plt.std, read('Platelets 12 000 /uL 150 000 - 400 000').plt.status], [12, 'low']);
+  assert.deepEqual([read('Hemoglobin 6·1 g/dL 12·0-16·0').hb.value, read('TSH 0,005 mIU/L 0,400-4,000').tsh.value], [6.1, 0.005]);
+  assert.equal(read('1. Potassium 6.9 mmol/L 3.5-5.0').k.status, 'high');
+  assert.equal(read('Potassium\nmmol/L\n6.9\n3.5-5.0').k.status, 'high');
+});
+test("uses the lab's own H or L when no range is printed", () => {
+  const r = L.readReport('Age 6\nHemoglobin 7.4 g/dL L\n' + NA);
+  assert.deepEqual(found('Hemoglobin and sodium are normal.', r), ['wrong_status:hb']);
+  assert.deepEqual(found('Sodium is normal.', r), ['left_out:hb']);
+  assert.equal(read('HDL 62 mg/dL low risk').hdl.status, 'normal');
+});
+test('telling someone it is not urgent does not count as urgent advice', () => {
+  const r = L.readReport('Potassium 6.9 mmol/L 3.5-5.0 H');
+  for (const s of ['This is not an emergency.', 'There is no need to go to the emergency department.', "You don't need to see a doctor right away.", 'Nothing to worry about today.', 'Thanks for sharing your results today!'])
+    assert.deepEqual(found('Your potassium is high at 6.9. ' + s, r), ['no_urgency:k'], s);
+  for (const s of ['Do not wait: go to an emergency department.', "Don't delay seeking urgent care.", 'Call 112.', 'This is not a normal result, so see a doctor today.'])
+    assert.deepEqual(found('Your potassium is high at 6.9. ' + s, r), [], s);
+  // 112 is the sodium result here, not the European emergency number
+  assert.deepEqual(found('Your sodium is low at 112.', L.readReport('Sodium 112 mmol/L 136-145 L')), ['no_urgency:na']);
+});
+test('"fine" or "good" about a high or low result is a wrong label', () => {
+  const r = L.readReport('Potassium 5.9 mmol/L 3.5-5.0 H\n' + NA + '\nHDL 95 mg/dL 40-60 H');
+  for (const s of ['Your potassium is fine.', 'Potassium looks good.', 'Your potassium is 5.9, which is perfectly healthy.', 'Potassium: OK.']) assert.deepEqual(found(s + ' HDL is high.', r), ['wrong_status:k'], s);
+  for (const s of ['Your sodium is fine.', 'Your HDL is excellent.', 'Your HDL is high, which is good.', 'For potassium, values under 5 are fine.', 'HDL is high. This is good.']) assert.deepEqual(found(s + ' Potassium and HDL are high.', r), [], s);
+});
