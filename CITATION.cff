@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the information below."
+type: software
+title: "LabProof: checking AI explanations of blood tests against the lab report"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/sam34makes/labproof"
+authors:
+  - given-names: Amir
+    family-names: Hashemi
+abstract: >-
+  LabProof compares a chatbot's explanation of a blood test with the numbers in
+  the lab report. It shows statements that do not match and high or low results
+  that were left out. It runs in the browser and sends nothing anywhere. On 80
+  new cases it caught 43 of 48 planted mistakes and wrongly flagged 6 of 40
+  correct explanations. Claude models wrote those cases, and the software was
+  made with AI assistance. It is not a medical device, and it has not been
+  tested on patients or reviewed by a laboratory doctor.
+keywords:
+  - laboratory medicine
+  - blood tests
+  - fact checking
+  - swarm learning
+  - large language models
