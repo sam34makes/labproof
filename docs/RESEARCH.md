@@ -37,7 +37,9 @@ Claude models wrote four sets of made-up reports and explanations, half of them 
 | C | 80 | 37 of 48 | 15 of 40 |
 | **D** | 80 | **43 of 48** | **6 of 40** |
 
-The published checker is exactly the version that was scored on set D. Nothing was changed after seeing it, so set D is the fair result. Sets A to C now score 108 of 108 with no false flags, because their mistakes were fixed one by one.
+The first published checker is exactly the version that was scored on set D, so that first run is the fair result. Sets A to C now score 108 of 108 with no false flags, because their mistakes were fixed one by one.
+
+The checker was changed later so that unread lines, two results on one line, "not an emergency" and "your potassium is fine" no longer pass as clean. These problems were found with separate made-up inputs, not with set D. All four sets were then run again and every score stayed the same (set D: 43 of 48 and 6 of 40). By then set D had been seen, so this rerun only shows that nothing got worse. It is not a new test on unseen cases.
 
 After sets B and C, most problems came from how people write limits ("the cutoff is 200", "under 5 is expected"), so the checker now reads limits as well as ranges.
 

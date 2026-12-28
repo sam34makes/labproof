@@ -18,7 +18,7 @@ node cli.js report.txt                   # check only the report
 node cli.js report.txt --prompt          # make a safer prompt for any chatbot
 ```
 
-It exits with 0 when nothing is wrong, 1 when the explanation has problems, and 2 when it cannot read the input. Add `--json` for use in other programs.
+It exits with 0 when everything was read and nothing is wrong, 1 when the explanation has problems, and 2 when it could not read or check all of the input. Add `--json` for use in other programs.
 
 ## What it catches
 
@@ -33,6 +33,8 @@ It exits with 0 when nothing is wrong, 1 when the explanation has problems, and 
 | No urgency | Potassium of 6.9 with no advice to get help quickly |
 
 It also checks the report itself: unlikely units, flags that disagree with the printed range, blood count arithmetic, anion gap, signs of tube-additive (EDTA) contamination, and signs that IV fluid got into the sample.
+
+If a line of the report was not read, or a line holds two results and it cannot tell which is current, LabProof names it and says that not everything was checked.
 
 It knows 51 everyday tests, English and Italian test names, US and SI units, and decimal commas. Explanations must be in English.
 
@@ -53,7 +55,7 @@ Averages of three runs. Trained on 6,963 people from the CDC's NHANES survey (20
 
 ## How well does it check explanations?
 
-On 80 new cases it had never seen, this version **caught 43 of 48 planted mistakes (90%)** and **wrongly flagged 6 of 40 correct explanations (15%)**. So a flag is a reason to reread that sentence, not proof that the AI was wrong.
+On 80 new cases it had never seen, the first published version **caught 43 of 48 planted mistakes (90%)** and **wrongly flagged 6 of 40 correct explanations (15%)**. So a flag is a reason to reread that sentence, not proof that the AI was wrong. The checker has changed since then. It gives the same result on these 80 cases, but they are no longer new to it.
 
 | Kind of mistake | Caught |
 | --- | --- |
@@ -62,6 +64,16 @@ On 80 new cases it had never seen, this version **caught 43 of 48 planted mistak
 | Wrong label, wrong range | 6 of 8 each |
 
 Claude models wrote the reports and explanations, and planted the mistakes. Real chatbot answers may be harder. Earlier versions did worse on new cases, and [the full history is here](docs/RESEARCH.md#how-the-explanation-checker-was-tested). Its most common false flag is a white cell type (such as neutrophils) read as the total white cell count.
+
+## How it differs from similar projects
+
+These projects write an explanation or find ranges. LabProof checks an explanation that something else wrote. Their pages were read in December 2026; the tools were not tested.
+
+| Project | What its page says it does |
+| --- | --- |
+| [Medical Test Report Analyzer](https://github.com/armanjscript/medical-test-report-analyzer) | Reads a photo of a report and writes an interpretation with a language model on your computer. LabProof cannot read photos. |
+| [Patient-friendly lab explainer](https://openexchange.intersystems.com/package/patient-friendly-lab-explainer) | Writes plain-language summaries by rules, from hospital data in FHIR format |
+| [Lab-AI](https://arxiv.org/abs/2409.18986) | A research system that looks up normal ranges to fit the person. LabProof uses the printed range, or typical adult ranges. |
 
 ## Training data for language models
 
@@ -84,7 +96,7 @@ The labels come from what was planted, not from LabProof. The sentences come fro
 ## Rebuild or test
 
 ```sh
-node --test                     # 24 tests
+node --test                     # 32 tests
 node eval/score.js              # the scores above
 node data/make.js               # training files
 python train/train.py nhanes/   # swarm model; needs numpy and pandas, and an empty folder called nhanes
